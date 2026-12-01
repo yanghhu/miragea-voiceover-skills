@@ -1,0 +1,19 @@
+# Campus Life Listening Practice (original sample)
+## Q1 Library hours
+A: Excuse me, what time does the library close on Friday?
+B: It closes at six, but it stays open until nine on weekdays before exams.
+A: Great, I will study there on Thursday evening then.
+Q: When does the library close on Friday?
+Key: B
+## Q2 Changing a class
+A: Hi, I would like to change my Tuesday art class to Wednesday.
+B: Wednesday is full, but there is a place on Thursday at four.
+A: Thursday works for me. Please put my name down.
+Q: Which day will the girl attend art class?
+Key: C
+## Q3 Weekend plan
+A: Are you free this Saturday? We could go hiking near the lake.
+B: I have a football match in the morning, but I am free after lunch.
+A: Perfect. Let us meet at the station at two.
+Q: What time will they meet?
+Key: A
