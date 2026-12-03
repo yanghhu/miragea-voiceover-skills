@@ -1,0 +1,11 @@
+// 示例：英语课文跟读（内容为原创演示句，仅演示格式）
+== Unit 1 Hello ==
+Good morning, Amy. | 早上好，艾米。
+Good morning, Tom. How are you? | 早上好，汤姆。你好吗？
+I am fine, thank you. | 我很好，谢谢。
+This is my new school bag. | 这是我的新书包。
+It is blue and white. | 它是蓝白相间的。
+== Unit 2 My Day ==
+I get up at six thirty. | 我六点半起床。
+I have breakfast with my family. | 我和家人一起吃早餐。
+Then I go to school by bus. | 然后我坐公交车去学校。
