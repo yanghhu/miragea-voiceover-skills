@@ -42,6 +42,7 @@ Script in, multi-voice voiceover WAV + timed SRT subtitles + per-line timing JSO
 | [门店广播｜商超循环播报·促销与闭店提醒音频](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/store-announcements) | Store Announcements · Retail PA Audio | 广播稿填好店名和营业时间，逐条配成语音，拼成循环文件，附清单和播放列表 · Fill placeholders once, voice every store announcement, get a loop track and manifest |
 | [时间轴配音｜按秒卡点配音·台词对轨](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/timeline-dubbing) | Timeline Dubbing · Cue Sheet to One Track | 台词表写好开始结束时间，逐句配音按起点放进同一条音轨，报告哪句超出时间格 · Place every cue at its start time on one track and see which lines overrun |
 | [口播改稿补录｜局部重配·只重做改动的句子](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/revision-redub) | Revision Redub · Re-voice Only Edited Lines | 口播稿改了几句，只重配改动和新增的句子，其余复用，拼成完整音轨 · Re-voice only edited lines, reuse the rest |
+| [情绪标签配音｜台词情绪标注·同句多标签试听](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/emotion-tag-voiceover) | Emotion Tag Voiceover · Per-line Tags | 每句台词加情绪标签，先核对、再试听、最后逐句配音拼成完整音轨 · Tag each line, check, audition, then voice |
 | [视频翻译｜双语字幕·英文配音·字幕翻译](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/video-translation-dubbing) | Video Translation · Bilingual Subtitles · AI Dubbing | 视频翻译：识别字幕 → Agent 翻译对照表 → 中英双语字幕 → 按原时间码配外语 · Bilingual subtitles and AI dubbing | `skills/video-translation-dubbing` |
 
 每个技能文件夹都包含 `SKILL.md`（完整用法、写稿方法、FAQ）、`README.md`、`examples/` 示例和 `scripts/`（技能主脚本 + `miragea_audio.py` 官方客户端）；新技能还带 `assets/` 封面和流程图。

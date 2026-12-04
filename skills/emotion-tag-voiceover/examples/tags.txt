@@ -1,0 +1,9 @@
+# 示例标签表：只是演示格式。真实可用的标签以 capabilities 返回为准，用 capabilities 的 tags[].label 替换这里。
+平静
+着急
+叹气
+难过
+温柔
+轻笑
+耳语
+惊讶

@@ -1,6 +1,6 @@
 # Miragea AI 配音与字幕技能合集 (miragea-voiceover-skills)
 
-> 31 个 Agent Skills（SKILL.md 格式）：AI配音、口播配音、电影解说配音、文字转语音、声音克隆、字幕生成、小说推文配音、PPT配音、AI播客、漫剧配音、视频文案提取、AI有声书、叫卖录音、彩铃制作、听写音频、游戏配音、冥想引导、广告配音、视频翻译、睡前故事、景区讲解、英语听力材料、诗歌朗诵配音、文章转语音、IVR语音提示、年会主持串词、AI配音不自然、新闻播报、课文跟读、健身口令、门店广播。文字稿逐句调用 Miragea 官方客户端生成配音，本地拼成整段 WAV，并输出带时间轴的 SRT 字幕和逐句 manifest.json；音色用账号里的角色（可用本人录音创建私有角色）；已有音视频可识别为 SRT / TXT / JSON。本地只需 Python 3.9+ 标准库、无需显卡；单句字数、限额和计费以 capabilities 实时返回为准。服务：Miragea 开放 API（https://miragea.ai/v1）。
+> 32 个 Agent Skills（SKILL.md 格式）：AI配音、口播配音、电影解说配音、文字转语音、声音克隆、字幕生成、小说推文配音、PPT配音、AI播客、漫剧配音、视频文案提取、AI有声书、叫卖录音、彩铃制作、听写音频、游戏配音、冥想引导、广告配音、视频翻译、睡前故事、景区讲解、英语听力材料、诗歌朗诵配音、文章转语音、IVR语音提示、年会主持串词、AI配音不自然、新闻播报、课文跟读、健身口令、门店广播。文字稿逐句调用 Miragea 官方客户端生成配音，本地拼成整段 WAV，并输出带时间轴的 SRT 字幕和逐句 manifest.json；音色用账号里的角色（可用本人录音创建私有角色）；已有音视频可识别为 SRT / TXT / JSON。本地只需 Python 3.9+ 标准库、无需显卡；单句字数、限额和计费以 capabilities 实时返回为准。服务：Miragea 开放 API（https://miragea.ai/v1）。
 
 AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV + timed SRT + per-line timing JSON out, via the official Miragea client (generate / recognize). Roles in your account (create a private role from your own recording); speech-to-subtitles for existing media. No GPU.
 
@@ -38,6 +38,7 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [门店广播](skills/store-announcements/SKILL.md): 门店广播音频：把带店名、营业时间占位符的广播稿批量配成语音，每条广播一个WAV，再拼成条间留停顿的循环播放文件，另附清单和播放列表，用账号角色配音，本地无需显卡可离线试跑。 (Store Announcements · Retail PA Audio)
 - [时间轴配音](skills/timeline-dubbing/SKILL.md): 时间轴配音：把带开始结束时间的台词表逐条配成语音，按起点放到同一条音轨，并报告每句是否超出时间格，可自动加速重新生成，另附LRC时间轴，用账号角色配音，本地无需显卡可离线试跑。 (Timeline Dubbing · Cue Sheet to One Track)
 - [口播改稿补录](skills/revision-redub/SKILL.md): 口播改稿补录：口播稿改了几句，只把改动和新增的句子重新配音，没改的句子直接复用，再按停顿和响度拼成完整音轨，附逐句报告和LRC，用你账号里的角色配音，本地无需显卡可离线试跑。 (Revision Redub · Re-voice Only Edited Lines)
+- [情绪标签配音](skills/emotion-tag-voiceover/SKILL.md): 情绪标签配音：给每句台词加上情绪标签，先用同一句话对比试听不同标签，再核对标签是否是账号可用的，最后逐句配音拼成完整音轨，附清单和LRC，用你账号里的角色，本地无需显卡可离线试跑。
 - [视频翻译](skills/video-translation-dubbing/SKILL.md): 视频翻译工具：先把视频语音识别成字幕，生成原文译文对照表交给Agent翻译，再输出中英双语字幕、单语字幕，并可用你自己的克隆音色按原时间码配英文等外语，超时台词自动加速并逐句报告。 (Video Translation · Bilingual Subtitles · AI Dubbing)
 
 ## 共同用法
