@@ -36,6 +36,7 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [课文跟读](skills/follow-reading-audio/SKILL.md): 课文跟读音频：把英语或语文课文逐句配成先读、留白、再读的跟读练习，句后留出与句长相当的跟读时间，可先慢读再正常读，输出WAV、LRC和字幕，用账号角色配音，本地无需显卡可离线试跑。 (Follow-Reading Audio · Lesson Sentences · Repeat Gaps)
 - [健身口令](skills/workout-voice-cues/SKILL.md): 健身口令音频：把动作名和秒数写成训练计划，自动配成带动作报名、过半提示、三二一倒计时、休息预告的计时语音，用账号角色配音，输出WAV、LRC和字幕，本地无需显卡可离线试跑。 (Workout Voice Cues · Interval Timer Audio)
 - [门店广播](skills/store-announcements/SKILL.md): 门店广播音频：把带店名、营业时间占位符的广播稿批量配成语音，每条广播一个WAV，再拼成条间留停顿的循环播放文件，另附清单和播放列表，用账号角色配音，本地无需显卡可离线试跑。 (Store Announcements · Retail PA Audio)
+- [时间轴配音](skills/timeline-dubbing/SKILL.md): 时间轴配音：把带开始结束时间的台词表逐条配成语音，按起点放到同一条音轨，并报告每句是否超出时间格，可自动加速重新生成，另附LRC时间轴，用账号角色配音，本地无需显卡可离线试跑。 (Timeline Dubbing · Cue Sheet to One Track)
 - [视频翻译](skills/video-translation-dubbing/SKILL.md): 视频翻译工具：先把视频语音识别成字幕，生成原文译文对照表交给Agent翻译，再输出中英双语字幕、单语字幕，并可用你自己的克隆音色按原时间码配英文等外语，超时台词自动加速并逐句报告。 (Video Translation · Bilingual Subtitles · AI Dubbing)
 
 ## 共同用法
