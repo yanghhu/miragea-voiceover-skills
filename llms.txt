@@ -1,6 +1,6 @@
 # Miragea AI 配音与字幕技能合集 (miragea-voiceover-skills)
 
-> 37 个 Agent Skills（SKILL.md 格式）：AI配音、口播配音、电影解说配音、文字转语音、声音克隆、字幕生成、小说推文配音、PPT配音、AI播客、漫剧配音、视频文案提取、AI有声书、叫卖录音、彩铃制作、听写音频、游戏配音、冥想引导、广告配音、视频翻译、睡前故事、景区讲解、英语听力材料、诗歌朗诵配音、文章转语音、IVR语音提示、年会主持串词、AI配音不自然、新闻播报、课文跟读、健身口令、门店广播、会议录音转纪要。文字稿逐句调用 Miragea 官方客户端生成配音，本地拼成整段 WAV，并输出带时间轴的 SRT 字幕和逐句 manifest.json；音色用账号里的角色（可用本人录音创建私有角色）；已有音视频可识别为 SRT / TXT / JSON。本地只需 Python 3.9+ 标准库、无需显卡；单句字数、限额和计费以 capabilities 实时返回为准。服务：Miragea 开放 API（https://miragea.ai/v1）。
+> 39 个 Agent Skills（SKILL.md 格式）：AI配音、口播配音、电影解说配音、文字转语音、声音克隆、字幕生成、小说推文配音、PPT配音、AI播客、漫剧配音、视频文案提取、AI有声书、叫卖录音、彩铃制作、听写音频、游戏配音、冥想引导、广告配音、视频翻译、睡前故事、景区讲解、英语听力材料、诗歌朗诵配音、文章转语音、IVR语音提示、年会主持串词、AI配音不自然、新闻播报、课文跟读、健身口令、门店广播、会议录音转纪要、转写校对、Agent语音播报、台词分轨导出。文字稿逐句调用 Miragea 官方客户端生成配音，本地拼成整段 WAV，并输出带时间轴的 SRT 字幕和逐句 manifest.json；音色用账号里的角色（可用本人录音创建私有角色）；已有音视频可识别为 SRT / TXT / JSON。本地只需 Python 3.9+ 标准库、无需显卡；单句字数、限额和计费以 capabilities 实时返回为准。服务：Miragea 开放 API（https://miragea.ai/v1）。
 
 AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV + timed SRT + per-line timing JSON out, via the official Miragea client (generate / recognize). Roles in your account (create a private role from your own recording); speech-to-subtitles for existing media. No GPU.
 
@@ -43,6 +43,7 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [会议录音转纪要](skills/meeting-recording-minutes/SKILL.md): 会议录音转纪要：把会议录音识别成带时间轴的文字稿，标出决议、待办、日期等候选句，检查每项待办有负责人和截止日，再用你账号里的角色语音回放决议待办，本地无需显卡，可离线试跑。 (Meeting Recording to Minutes · Transcript · To-dos)
 - [转写校对](skills/transcript-proofread/SKILL.md): 转写校对：把录音识别出的字幕按你的热词表替换错写，标出相近的可疑词和重复口误，检查字幕过长过快与时间重叠，逐处记入改动清单，还能用账号角色语音试听改过的句子，本地无需显卡可离线试跑。 (Transcript Proofread · Glossary Fix · Subtitle Check)
 - [Agent语音播报](skills/agent-voice-notify/SKILL.md): Agent语音播报：用你自己的账号角色把任务完成、需要确认、出错等各类提醒配成短语音包，挂到 Claude Code 等的钩子里自动播放，播放不联网，本地无需显卡，可离线试跑。 (Agent Voice Notify · Spoken Task Alerts · Hook Playback)
+- [台词分轨导出](skills/dialogue-stems/SKILL.md): 台词分轨导出：把多角色对白台词本用你自己的账号角色逐句配成干声，每个角色各输出一条同起点同长度的分轨WAV并附分轨表，方便导入剪辑软件单独改某一句，本地无需显卡，可离线试跑。 (Dialogue Stems · Per-Role Tracks · Cue Sheet)
 - [视频翻译](skills/video-translation-dubbing/SKILL.md): 视频翻译工具：先把视频语音识别成字幕，生成原文译文对照表交给Agent翻译，再输出中英双语字幕、单语字幕，并可用你自己的克隆音色按原时间码配英文等外语，超时台词自动加速并逐句报告。 (Video Translation · Bilingual Subtitles · AI Dubbing)
 
 ## 共同用法
