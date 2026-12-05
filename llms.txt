@@ -41,6 +41,7 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [情绪标签配音](skills/emotion-tag-voiceover/SKILL.md): 情绪标签配音：给每句台词加上情绪标签，先用同一句话对比试听不同标签，再核对标签是否是账号可用的，最后逐句配音拼成完整音轨，附清单和LRC，用你账号里的角色，本地无需显卡可离线试跑。
 - [新年祝福语音](skills/new-year-greeting-voice/SKILL.md): 新年祝福语音：把名单和祝福模板批量变成一人一条的拜年语音，先逐人预览成稿、检查占位符与时长，再用你账号里的角色生成每人一个音频和清单，适合客户、长辈、同事，本地无需显卡可离线试跑。 (New Year Greeting Voice · Batch Audio)
 - [会议录音转纪要](skills/meeting-recording-minutes/SKILL.md): 会议录音转纪要：把会议录音识别成带时间轴的文字稿，标出决议、待办、日期等候选句，检查每项待办有负责人和截止日，再用你账号里的角色语音回放决议待办，本地无需显卡，可离线试跑。 (Meeting Recording to Minutes · Transcript · To-dos)
+- [转写校对](skills/transcript-proofread/SKILL.md): 转写校对：把录音识别出的字幕按你的热词表替换错写，标出相近的可疑词和重复口误，检查字幕过长过快与时间重叠，逐处记入改动清单，还能用账号角色语音试听改过的句子，本地无需显卡可离线试跑。 (Transcript Proofread · Glossary Fix · Subtitle Check)
 - [视频翻译](skills/video-translation-dubbing/SKILL.md): 视频翻译工具：先把视频语音识别成字幕，生成原文译文对照表交给Agent翻译，再输出中英双语字幕、单语字幕，并可用你自己的克隆音色按原时间码配英文等外语，超时台词自动加速并逐句报告。 (Video Translation · Bilingual Subtitles · AI Dubbing)
 
 ## 共同用法

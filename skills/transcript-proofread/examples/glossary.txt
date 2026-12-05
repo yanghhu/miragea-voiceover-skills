@@ -1,0 +1,8 @@
+# 词表示例：每行一个正确写法；“错写,错写=正确写法”用于自动替换
+ChatGPT
+几批提,吉普提=ChatGPT
+Seed TTS 3.0
+Seed TTS 三点零=Seed TTS 3.0
+扣子
+剪映
+字幕识别

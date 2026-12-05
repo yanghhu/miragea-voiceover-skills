@@ -45,6 +45,7 @@ Script in, multi-voice voiceover WAV + timed SRT subtitles + per-line timing JSO
 | [情绪标签配音｜台词情绪标注·同句多标签试听](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/emotion-tag-voiceover) | Emotion Tag Voiceover · Per-line Tags | 每句台词加情绪标签，先核对、再试听、最后逐句配音拼成完整音轨 · Tag each line, check, audition, then voice |
 | [新年祝福语音｜批量拜年语音·一人一条定制祝福](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/new-year-greeting-voice) | New Year Greeting Voice · Batch Audio | 名单加祝福模板，逐人预览、检查，再批量生成一人一条的拜年语音 · One personal greeting voice per contact |
 | [会议录音转纪要｜录音转文字·待办提取·纪要检查](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/meeting-recording-minutes) | Meeting Recording to Minutes · Transcript · To-dos | 会议录音识别成带时间轴文字稿，标出决议待办候选，检查负责人和截止日，再语音回放 · Timed transcript, flagged to-dos, owner and deadline check, spoken recap |
+| [转写校对｜热词表纠错·字幕校对·可疑词标出](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/transcript-proofread) | Transcript Proofread · Glossary Fix · Subtitle Check | 转写稿按热词表纠错并逐处留痕，标出可疑词，检查字幕过长过快和时间重叠 · Glossary fixes with change log, suspect scan, subtitle timing check |
 | [视频翻译｜双语字幕·英文配音·字幕翻译](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/video-translation-dubbing) | Video Translation · Bilingual Subtitles · AI Dubbing | 视频翻译：识别字幕 → Agent 翻译对照表 → 中英双语字幕 → 按原时间码配外语 · Bilingual subtitles and AI dubbing | `skills/video-translation-dubbing` |
 
 每个技能文件夹都包含 `SKILL.md`（完整用法、写稿方法、FAQ）、`README.md`、`examples/` 示例和 `scripts/`（技能主脚本 + `miragea_audio.py` 官方客户端）；新技能还带 `assets/` 封面和流程图。
