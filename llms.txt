@@ -1,6 +1,6 @@
 # Miragea AI 配音与字幕技能合集 (miragea-voiceover-skills)
 
-> 46 个 Agent Skills（SKILL.md 格式）：AI配音、口播配音、电影解说配音、文字转语音、声音克隆、字幕生成、小说推文配音、PPT配音、AI播客、漫剧配音、视频文案提取、AI有声书、叫卖录音、彩铃制作、听写音频、游戏配音、冥想引导、广告配音、视频翻译、睡前故事、景区讲解、英语听力材料、诗歌朗诵配音、文章转语音、IVR语音提示、年会主持串词、AI配音不自然、新闻播报、课文跟读、健身口令、门店广播、会议录音转纪要、转写校对、Agent语音播报、台词分轨导出、旁白字幕对齐、选角试音、读音校对、配音质检、宠物配音、演讲稿试讲、配音核对。文字稿逐句调用 Miragea 官方客户端生成配音，本地拼成整段 WAV，并输出带时间轴的 SRT 字幕和逐句 manifest.json；音色用账号里的角色（可用本人录音创建私有角色）；已有音视频可识别为 SRT / TXT / JSON。本地只需 Python 3.9+ 标准库、无需显卡；单句字数、限额和计费以 capabilities 实时返回为准。服务：Miragea 开放 API（https://miragea.ai/v1）。
+> 47 个 Agent Skills（SKILL.md 格式）：AI配音、口播配音、电影解说配音、文字转语音、声音克隆、字幕生成、小说推文配音、PPT配音、AI播客、漫剧配音、视频文案提取、AI有声书、叫卖录音、彩铃制作、听写音频、游戏配音、冥想引导、广告配音、视频翻译、睡前故事、景区讲解、英语听力材料、诗歌朗诵配音、文章转语音、IVR语音提示、年会主持串词、AI配音不自然、新闻播报、课文跟读、健身口令、门店广播、会议录音转纪要、转写校对、Agent语音播报、台词分轨导出、旁白字幕对齐、选角试音、读音校对、配音质检、宠物配音、演讲稿试讲、配音核对、文章转视频配音。文字稿逐句调用 Miragea 官方客户端生成配音，本地拼成整段 WAV，并输出带时间轴的 SRT 字幕和逐句 manifest.json；音色用账号里的角色（可用本人录音创建私有角色）；已有音视频可识别为 SRT / TXT / JSON。本地只需 Python 3.9+ 标准库、无需显卡；单句字数、限额和计费以 capabilities 实时返回为准。服务：Miragea 开放 API（https://miragea.ai/v1）。
 
 AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV + timed SRT + per-line timing JSON out, via the official Miragea client (generate / recognize). Roles in your account (create a private role from your own recording); speech-to-subtitles for existing media. No GPU.
 
@@ -51,6 +51,7 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [宠物配音](skills/pet-dialogue-dubbing/SKILL.md): 宠物配音：给猫狗等萌宠短剧写好对白，每只宠物绑定账号里的一个角色和语速，按镜头秒数逐句配音并排好顺序，生成对白音轨、镜头表和超镜头提示，改一句只重配一句，本地运行无需显卡。 (Pet Dialogue Dubbing · One Voice per Pet, Per Shot)
 - [演讲稿试讲](skills/speech-rehearsal/SKILL.md): 演讲稿试讲：把述职、发言、年会讲稿按小节写好，用账号里的一个角色逐句朗读，小节之间留停顿，生成整篇试讲音频和每节起止时间卡，可按目标分钟数调语速，改稿只重读改动句，本地运行无需显卡。 (Speech Rehearsal · Listen-Through with Time Card)
 - [配音核对](skills/voice-readback-check/SKILL.md): 配音核对：把配好的音频识别成文字，逐字对照原文稿，算出整体吻合率，列出漏读、读错和多出的句子并标注时间点，导出待重做句清单，批量配音交付前自查，本地运行无需显卡，可离线试跑。 (Voice Readback Check · Find Missed and Misread Lines)
+- [文章转视频配音](skills/article-video-shots/SKILL.md): 文章转视频配音：把长文章自动拆成分镜，逐镜用你自己的音色配音，导出每镜音频、带开始结束秒数的镜头时间表和字幕，每镜可写画面提示，方便按表剪辑视频，本地运行无需显卡，可离线试跑。 (Article to Video Narration · Shot List and Voice)
 - [视频翻译](skills/video-translation-dubbing/SKILL.md): 视频翻译工具：先把视频语音识别成字幕，生成原文译文对照表交给Agent翻译，再输出中英双语字幕、单语字幕，并可用你自己的克隆音色按原时间码配英文等外语，超时台词自动加速并逐句报告。 (Video Translation · Bilingual Subtitles · AI Dubbing)
 
 ## 共同用法
