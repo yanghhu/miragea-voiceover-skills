@@ -1,0 +1,11 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:03.20,Default,,0,0,0,,{\an8\pos(960,60)}本期教程：字幕格式转换
+Dialogue: 0,0:00:03.50,0:00:07.00,Default,,0,0,0,,先把 {\b1}ASS{\b0} 转成 SRT，\N再检查时间有没有变
+Dialogue: 0,0:00:07.40,0:00:10.10,Default,,0,0,0,,Import the file into your editor.
+Dialogue: 0,0:00:10.50,0:00:13.00,Default,,0,0,0,,{\fad(200,200)}转换完成，我们下期见。
