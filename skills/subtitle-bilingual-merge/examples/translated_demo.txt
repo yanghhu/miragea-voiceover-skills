@@ -1,0 +1,16 @@
+1
+00:00:00,400 --> 00:00:03,000
+Hello, welcome to today's video.
+
+2
+00:00:03,500 --> 00:00:06,900
+This time we talk about making bilingual subtitles.
+
+3
+00:00:07,200 --> 00:00:13,600
+Original on top, translation below, both languages in one cue.
+
+4
+00:00:14,300 --> 00:00:17,000
+Merge first, then check for mismatches.
+
