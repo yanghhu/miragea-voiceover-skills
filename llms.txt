@@ -1,6 +1,6 @@
 # Miragea AI 配音与字幕技能合集 (miragea-voiceover-skills)
 
-> 55 个 Agent Skills（SKILL.md 格式）：AI配音、口播配音、电影解说配音、文字转语音、声音克隆、字幕生成、小说推文配音、PPT配音、AI播客、漫剧配音、视频文案提取、AI有声书、叫卖录音、彩铃制作、听写音频、游戏配音、冥想引导、广告配音、视频翻译、睡前故事、景区讲解、英语听力材料、诗歌朗诵配音、文章转语音、IVR语音提示、年会主持串词、AI配音不自然、新闻播报、课文跟读、健身口令、门店广播、会议录音转纪要、转写校对、Agent语音播报、台词分轨导出、旁白字幕对齐、选角试音、读音校对、配音质检、宠物配音、演讲稿试讲、配音核对、文章转视频配音、口播字数计算、视频章节生成、配音授权台账、字幕断句、口播粗剪、字幕格式转换、字幕不同步检查、双语字幕合并。文字稿逐句调用 Miragea 官方客户端生成配音，本地拼成整段 WAV，并输出带时间轴的 SRT 字幕和逐句 manifest.json；音色用账号里的角色（可用本人录音创建私有角色）；已有音视频可识别为 SRT / TXT / JSON。本地只需 Python 3.9+ 标准库、无需显卡；单句字数、限额和计费以 capabilities 实时返回为准。服务：Miragea 开放 API（https://miragea.ai/v1）。
+> 56 个 Agent Skills（SKILL.md 格式）：AI配音、口播配音、电影解说配音、文字转语音、声音克隆、字幕生成、小说推文配音、PPT配音、AI播客、漫剧配音、视频文案提取、AI有声书、叫卖录音、彩铃制作、听写音频、游戏配音、冥想引导、广告配音、视频翻译、睡前故事、景区讲解、英语听力材料、诗歌朗诵配音、文章转语音、IVR语音提示、年会主持串词、AI配音不自然、新闻播报、课文跟读、健身口令、门店广播、会议录音转纪要、转写校对、Agent语音播报、台词分轨导出、旁白字幕对齐、选角试音、读音校对、配音质检、宠物配音、演讲稿试讲、配音核对、文章转视频配音、口播字数计算、视频章节生成、配音授权台账、字幕断句、口播粗剪、字幕格式转换、字幕不同步检查、双语字幕合并、克隆录音体检。文字稿逐句调用 Miragea 官方客户端生成配音，本地拼成整段 WAV，并输出带时间轴的 SRT 字幕和逐句 manifest.json；音色用账号里的角色（可用本人录音创建私有角色）；已有音视频可识别为 SRT / TXT / JSON。本地只需 Python 3.9+ 标准库、无需显卡；单句字数、限额和计费以 capabilities 实时返回为准。服务：Miragea 开放 API（https://miragea.ai/v1）。
 
 AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV + timed SRT + per-line timing JSON out, via the official Miragea client (generate / recognize). Roles in your account (create a private role from your own recording); speech-to-subtitles for existing media. No GPU.
 
@@ -60,6 +60,7 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [字幕格式转换](skills/subtitle-format-convert/SKILL.md): 字幕格式转换：把SRT、VTT、ASS、LRC字幕互相转换，保留每条文字和起止时间，可整体平移，转完自动回读核对条数、文字和时间，导入剪辑软件前先验一遍，无需显卡，可离线试跑。 (Subtitle Format Converter · SRT VTT ASS LRC TXT)
 - [字幕不同步检查](skills/subtitle-drift-check/SKILL.md): 字幕不同步检查：把你的字幕和音视频识别出的时间逐条比对，量出差多少秒，判断是整体偏移、越往后越漂移还是局部错位，并写出平移或直线校正后的字幕，打印残余差值，无需显卡，可离线试跑。 (Subtitle Sync Check · Offset and Drift Fix)
 - [双语字幕合并](skills/subtitle-bilingual-merge/SKILL.md): 双语字幕合并：把原文字幕和译文字幕按序号或时间重叠配对，合成原文在上、译文在下的双语字幕文件，检查漏配、开始时间相差和偏宽的行，译文由你自己提供，本地无需显卡，可离线试跑，无需联网。 (Bilingual Subtitle Merge · Pair and Check)
+- [克隆录音体检](skills/voice-sample-check/SKILL.md): 克隆录音体检：创建声音角色前，先在本地检查录音的时长、音量、削波、底噪和信噪差，给出可用、注意或建议重录的结论，还能截取最干净的片段并裁掉首尾静音，不联网、无需显卡，可离线试跑。 (Voice Sample Check · Test a Recording Before Cloning)
 - [视频翻译](skills/video-translation-dubbing/SKILL.md): 视频翻译工具：先把视频语音识别成字幕，生成原文译文对照表交给Agent翻译，再输出中英双语字幕、单语字幕，并可用你自己的克隆音色按原时间码配英文等外语，超时台词自动加速并逐句报告。 (Video Translation · Bilingual Subtitles · AI Dubbing)
 
 ## 共同用法
