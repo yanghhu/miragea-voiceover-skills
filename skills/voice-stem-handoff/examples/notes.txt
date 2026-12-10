@@ -1,0 +1,5 @@
+# 干声交付目录约定
+# source.srt  原片字幕，每条的开始时间就是这一行配音在整轨上的起点
+# lines/001.wav 002.wav ...  逐行配音，文件序号对应字幕条序号
+# 重配某一行：用官方客户端生成，保存成同一个序号，再运行 build 和 verify
+python3 scripts/miragea_audio.py generate --text "This is the retaken line." --actor-name 我的声音 --format wav --speed 1.1 --wait --output lines/003.wav

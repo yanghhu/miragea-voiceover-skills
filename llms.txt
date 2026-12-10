@@ -62,6 +62,7 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [双语字幕合并](skills/subtitle-bilingual-merge/SKILL.md): 双语字幕合并：把原文字幕和译文字幕按序号或时间重叠配对，合成原文在上、译文在下的双语字幕文件，检查漏配、开始时间相差和偏宽的行，译文由你自己提供，本地无需显卡，可离线试跑，无需联网。 (Bilingual Subtitle Merge · Pair and Check)
 - [克隆录音体检](skills/voice-sample-check/SKILL.md): 克隆录音体检：创建声音角色前，先在本地检查录音的时长、音量、削波、底噪和信噪差，给出可用、注意或建议重录的结论，还能截取最干净的片段并裁掉首尾静音，不联网、无需显卡，可离线试跑。 (Voice Sample Check · Test a Recording Before Cloning)
 - [配音版本验收](skills/dub-delivery-check/SKILL.md): 配音版本验收：多语言配音交付前，对照原片字幕的时间槽位逐个语言检查超出槽位、漏句、多句、静音和削波，给出合格或待修结论和提速倍数，合格版本再打包写 SHA256 清单，不联网。 (Dub Delivery Check · Verify Every Language Version)
+- [配音干声交付](skills/voice-stem-handoff/SKILL.md): 配音干声交付：把逐句配音WAV按字幕起点放进同一条纯人声整轨，并导出Audacity标签、时间码标记表和EDL，回读核对后报告超槽位与重叠，后期混音接手即用，本地无需显卡。 (Voice Stem Handoff · Dry Vocal Track and Markers)
 - [视频翻译](skills/video-translation-dubbing/SKILL.md): 视频翻译工具：先把视频语音识别成字幕，生成原文译文对照表交给Agent翻译，再输出中英双语字幕、单语字幕，并可用你自己的克隆音色按原时间码配英文等外语，超时台词自动加速并逐句报告。 (Video Translation · Bilingual Subtitles · AI Dubbing)
 
 ## 共同用法
