@@ -1,0 +1,5 @@
+# 配音版本验收目录约定
+# source.srt  原片字幕，每一条是一个时间槽位
+# versions/en/001.wav 002.wav ...  每个语言一个文件夹，文件序号对应字幕条序号
+# 重配某一行：先看 fix_list.txt 给的提速倍数，再用官方客户端重新生成这一行
+python3 scripts/miragea_audio.py generate --text "This is the retaken line." --actor-name 我的声音 --format wav --speed 1.2 --wait --output versions/en/002_retake.wav
