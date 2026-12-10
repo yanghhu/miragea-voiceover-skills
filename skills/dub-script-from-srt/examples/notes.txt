@@ -1,0 +1,4 @@
+# 字幕转配音稿之后：逐句配音的命令示例
+# 先看 script_out/script.md 里的整句，再用官方客户端逐句生成（需要 Key，按账号规则计费）
+python3 scripts/miragea_audio.py generate --text "第二步，合并断开的句子。" --actor-name 我的声音 --format wav --wait --output lines/003.wav
+# 想把整份稿子一次配完，可以用同系列的时间轴配音技能，输入 script.md 或 dub_lines.csv 里的文字和槽位
