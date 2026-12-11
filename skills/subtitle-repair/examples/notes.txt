@@ -1,0 +1,11 @@
+# 字幕修复之后：常见的下一步命令示例
+# 1) 先检查，不改文件（把 10 秒和 84 字符换成你的标准）：
+python3 scripts/subtitle_repair.py check 字幕.srt --max-sec 8 --max-chars 40
+# 2) 修复，重叠处让出 0.04 秒间隔：
+python3 scripts/subtitle_repair.py fix 字幕.srt -o repair_out --min-gap 0.04
+# 3) 看改动清单：
+cat repair_out/fix_report.md
+# 4) 字幕太长要重排：用同系列的字幕断句技能
+#    python3 scripts/subtitle_reflow.py check repair_out/repaired.srt
+# 5) 命令行里查识别接口的限制：
+python3 scripts/miragea_audio.py capabilities

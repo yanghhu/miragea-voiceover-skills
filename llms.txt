@@ -66,6 +66,7 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [字幕转配音稿](skills/dub-script-from-srt/SKILL.md): 字幕转配音稿：把SRT字幕清理成整句配音稿，去掉标记、音效提示和说话人标签，合并断在句中的字幕条，导出带槽位的稿件表和按句字幕，用账号里的角色配音，本地无需显卡可离线试跑。 (Subtitle to Dub Script · Clean Sentence Lines from SRT)
 - [长音频转写](skills/long-audio-transcribe/SKILL.md): 长音频转写：把几十分钟到数小时的长录音按停顿切成小段，逐段调用识别再合成一份带时间轴的SRT字幕和文字稿，可断点续传并列出空白与硬切片段，本地无需显卡，可用示例音频离线试跑。 (Long Audio Transcribe · Split at Pauses, Merge One SRT)
 - [字幕烧录](skills/subtitle-burn-in/SKILL.md): 字幕烧录：把SRT字幕按视频尺寸转成设好字体字号边距的ASS，自动换行并检查超宽行、显示太短和读不过来的字幕，再生成ffmpeg烧录命令，竖屏横屏都适用，本地无需显卡，可离线试跑。 (Subtitle Burn-In · SRT to ASS, Wide-Line Check, ffmpeg)
+- [字幕修复](skills/subtitle-repair/SKILL.md): 字幕修复：把打不开、乱码、编号错乱、时间重叠或有空条的SRT字幕读出来逐项列出问题，再写出排好序、重新编号、重叠已让开的干净字幕和改动清单，回读核对，无需显卡，可离线试跑。 (Subtitle Repair · Broken SRT, Overlaps, Garbled Text)
 - [视频翻译](skills/video-translation-dubbing/SKILL.md): 视频翻译工具：先把视频语音识别成字幕，生成原文译文对照表交给Agent翻译，再输出中英双语字幕、单语字幕，并可用你自己的克隆音色按原时间码配英文等外语，超时台词自动加速并逐句报告。 (Video Translation · Bilingual Subtitles · AI Dubbing)
 
 ## 共同用法
