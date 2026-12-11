@@ -1,0 +1,14 @@
+# 配音合成进视频：常见的下一步命令示例
+# 1) 先体检，不改任何文件：
+python3 scripts/voice_mux.py probe 视频.mp4 --voice voice.wav
+# 2) 配音从第 2.5 秒开始，保留原声但压低 8 分贝：
+python3 scripts/voice_mux.py build 视频.mp4 voice.wav -o mux_out --start 2.5 --orig-db -8 --run
+# 3) 完全替换原声（只留配音）：
+python3 scripts/voice_mux.py build 视频.mp4 voice.wav -o mux_out --mode replace --run
+# 4) 核对结果：
+python3 scripts/voice_mux.py verify mux_out/result.mp4 --video 视频.mp4
+# 5) 只想看命令，不合成（不加 --run）：
+python3 scripts/voice_mux.py build 视频.mp4 voice.wav -o mux_out
+cat mux_out/mux.sh
+# 6) 查识别和生成接口的限制：
+python3 scripts/miragea_audio.py capabilities
