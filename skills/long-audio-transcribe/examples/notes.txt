@@ -1,0 +1,7 @@
+# 长音频转写之后：常见的下一步命令示例
+# 1) 合并后的字幕想改成整句稿再配音：用同系列的字幕转配音稿技能
+#    python3 scripts/dub_script.py build merged/merged.srt -o script_out
+# 2) 只想看文字：merged/merged.txt 每条字幕一行
+# 3) 某一段识别为空：用 plan.md 里的时间范围听一下，必要时改小 --max-sec 重新 plan 再转写那一段
+# 4) 命令行里查服务端的限制：
+python3 scripts/miragea_audio.py capabilities

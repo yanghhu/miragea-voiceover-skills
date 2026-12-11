@@ -1,6 +1,6 @@
 # Miragea AI 配音与字幕技能合集 (miragea-voiceover-skills)
 
-> 56 个 Agent Skills（SKILL.md 格式）：AI配音、口播配音、电影解说配音、文字转语音、声音克隆、字幕生成、小说推文配音、PPT配音、AI播客、漫剧配音、视频文案提取、AI有声书、叫卖录音、彩铃制作、听写音频、游戏配音、冥想引导、广告配音、视频翻译、睡前故事、景区讲解、英语听力材料、诗歌朗诵配音、文章转语音、IVR语音提示、年会主持串词、AI配音不自然、新闻播报、课文跟读、健身口令、门店广播、会议录音转纪要、转写校对、Agent语音播报、台词分轨导出、旁白字幕对齐、选角试音、读音校对、配音质检、宠物配音、演讲稿试讲、配音核对、文章转视频配音、口播字数计算、视频章节生成、配音授权台账、字幕断句、口播粗剪、字幕格式转换、字幕不同步检查、双语字幕合并、克隆录音体检。文字稿逐句调用 Miragea 官方客户端生成配音，本地拼成整段 WAV，并输出带时间轴的 SRT 字幕和逐句 manifest.json；音色用账号里的角色（可用本人录音创建私有角色）；已有音视频可识别为 SRT / TXT / JSON。本地只需 Python 3.9+ 标准库、无需显卡；单句字数、限额和计费以 capabilities 实时返回为准。服务：Miragea 开放 API（https://miragea.ai/v1）。
+> 57 个 Agent Skills（SKILL.md 格式）：AI配音、口播配音、电影解说配音、文字转语音、声音克隆、字幕生成、小说推文配音、PPT配音、AI播客、漫剧配音、视频文案提取、AI有声书、叫卖录音、彩铃制作、听写音频、游戏配音、冥想引导、广告配音、视频翻译、睡前故事、景区讲解、英语听力材料、诗歌朗诵配音、文章转语音、IVR语音提示、年会主持串词、AI配音不自然、新闻播报、课文跟读、健身口令、门店广播、会议录音转纪要、转写校对、Agent语音播报、台词分轨导出、旁白字幕对齐、选角试音、读音校对、配音质检、宠物配音、演讲稿试讲、配音核对、文章转视频配音、口播字数计算、视频章节生成、配音授权台账、字幕断句、口播粗剪、字幕格式转换、字幕不同步检查、双语字幕合并、克隆录音体检。文字稿逐句调用 Miragea 官方客户端生成配音，本地拼成整段 WAV，并输出带时间轴的 SRT 字幕和逐句 manifest.json；音色用账号里的角色（可用本人录音创建私有角色）；已有音视频可识别为 SRT / TXT / JSON。本地只需 Python 3.9+ 标准库、无需显卡；单句字数、限额和计费以 capabilities 实时返回为准。服务：Miragea 开放 API（https://miragea.ai/v1）。
 
 AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV + timed SRT + per-line timing JSON out, via the official Miragea client (generate / recognize). Roles in your account (create a private role from your own recording); speech-to-subtitles for existing media. No GPU.
 
@@ -64,6 +64,7 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [配音版本验收](skills/dub-delivery-check/SKILL.md): 配音版本验收：多语言配音交付前，对照原片字幕的时间槽位逐个语言检查超出槽位、漏句、多句、静音和削波，给出合格或待修结论和提速倍数，合格版本再打包写 SHA256 清单，不联网。 (Dub Delivery Check · Verify Every Language Version)
 - [配音干声交付](skills/voice-stem-handoff/SKILL.md): 配音干声交付：把逐句配音WAV按字幕起点放进同一条纯人声整轨，并导出Audacity标签、时间码标记表和EDL，回读核对后报告超槽位与重叠，后期混音接手即用，本地无需显卡。 (Voice Stem Handoff · Dry Vocal Track and Markers)
 - [字幕转配音稿](skills/dub-script-from-srt/SKILL.md): 字幕转配音稿：把SRT字幕清理成整句配音稿，去掉标记、音效提示和说话人标签，合并断在句中的字幕条，导出带槽位的稿件表和按句字幕，用账号里的角色配音，本地无需显卡可离线试跑。 (Subtitle to Dub Script · Clean Sentence Lines from SRT)
+- [长音频转写](skills/long-audio-transcribe/SKILL.md): 长音频转写：把几十分钟到数小时的长录音按停顿切成小段，逐段调用识别再合成一份带时间轴的SRT字幕和文字稿，可断点续传并列出空白与硬切片段，本地无需显卡，可用示例音频离线试跑。 (Long Audio Transcribe · Split at Pauses, Merge One SRT)
 - [视频翻译](skills/video-translation-dubbing/SKILL.md): 视频翻译工具：先把视频语音识别成字幕，生成原文译文对照表交给Agent翻译，再输出中英双语字幕、单语字幕，并可用你自己的克隆音色按原时间码配英文等外语，超时台词自动加速并逐句报告。 (Video Translation · Bilingual Subtitles · AI Dubbing)
 
 ## 共同用法
