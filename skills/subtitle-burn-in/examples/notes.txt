@@ -1,0 +1,9 @@
+# 字幕烧录之后：常见的下一步命令示例
+# 1) 在 burn_out 目录运行烧录命令（需要本机 ffmpeg 带 libass，字体要已安装）：
+sh burn.sh
+# 2) 抽一帧看效果（第 4 秒，缩成 360 宽）：
+ffmpeg -ss 4 -i clip_subtitled.mp4 -frames:v 1 -vf scale=360:-1 frame.png
+# 3) 字幕太长要先重排：用同系列的字幕断句技能
+#    python3 scripts/subtitle_reflow.py check 字幕.srt
+# 4) 命令行里查识别接口的限制：
+python3 scripts/miragea_audio.py capabilities
