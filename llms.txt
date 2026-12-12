@@ -1,6 +1,6 @@
 # Miragea AI 配音与字幕技能合集 (miragea-voiceover-skills)
 
-> 66 个 Agent Skills（SKILL.md 格式）：AI配音、口播配音、电影解说配音、文字转语音、声音克隆、字幕生成、小说推文配音、PPT配音、AI播客、漫剧配音、视频文案提取、AI有声书、叫卖录音、彩铃制作、听写音频、游戏配音、冥想引导、广告配音、视频翻译、睡前故事、景区讲解、英语听力材料、诗歌朗诵配音、文章转语音、IVR语音提示、年会主持串词、AI配音不自然、新闻播报、课文跟读、健身口令、门店广播、会议录音转纪要、转写校对、Agent语音播报、台词分轨导出、旁白字幕对齐、选角试音、读音校对、配音质检、宠物配音、演讲稿试讲、配音核对、文章转视频配音、口播字数计算、视频章节生成、配音授权台账、字幕断句、口播粗剪、字幕格式转换、字幕不同步检查、双语字幕合并、克隆录音体检、配音合成进视频、字幕术语校对。文字稿逐句调用 Miragea 官方客户端生成配音，本地拼成整段 WAV，并输出带时间轴的 SRT 字幕和逐句 manifest.json；音色用账号里的角色（可用本人录音创建私有角色）；已有音视频可识别为 SRT / TXT / JSON。本地只需 Python 3.9+ 标准库、无需显卡；单句字数、限额和计费以 capabilities 实时返回为准。服务：Miragea 开放 API（https://miragea.ai/v1）。
+> 67 个 Agent Skills（SKILL.md 格式）：AI配音、口播配音、电影解说配音、文字转语音、声音克隆、字幕生成、小说推文配音、PPT配音、AI播客、漫剧配音、视频文案提取、AI有声书、叫卖录音、彩铃制作、听写音频、游戏配音、冥想引导、广告配音、视频翻译、睡前故事、景区讲解、英语听力材料、诗歌朗诵配音、文章转语音、IVR语音提示、年会主持串词、AI配音不自然、新闻播报、课文跟读、健身口令、门店广播、会议录音转纪要、转写校对、Agent语音播报、台词分轨导出、旁白字幕对齐、选角试音、读音校对、配音质检、宠物配音、演讲稿试讲、配音核对、文章转视频配音、口播字数计算、视频章节生成、配音授权台账、字幕断句、口播粗剪、字幕格式转换、字幕不同步检查、双语字幕合并、克隆录音体检、配音合成进视频、字幕术语校对。文字稿逐句调用 Miragea 官方客户端生成配音，本地拼成整段 WAV，并输出带时间轴的 SRT 字幕和逐句 manifest.json；音色用账号里的角色（可用本人录音创建私有角色）；已有音视频可识别为 SRT / TXT / JSON。本地只需 Python 3.9+ 标准库、无需显卡；单句字数、限额和计费以 capabilities 实时返回为准。服务：Miragea 开放 API（https://miragea.ai/v1）。
 
 AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV + timed SRT + per-line timing JSON out, via the official Miragea client (generate / recognize). Roles in your account (create a private role from your own recording); speech-to-subtitles for existing media. No GPU.
 
@@ -71,6 +71,7 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [字幕术语校对](skills/subtitle-glossary-check/SKILL.md): 字幕术语校对：拿你自己的专有名词词表检查SRT，找出列出的错写、大小写和全半角不统一、疑似错写，只改词表里列出的，时间轴和条数不动；自动字幕校对前先过一遍，无需显卡，可离线运行。 (Subtitle Glossary Check · Fix Terms in SRT)
 - [字幕关键词切片](skills/subtitle-keyword-clips/SKILL.md): 字幕关键词切片：在SRT字幕里搜关键词，按命中的时间点前后留白、合并相邻命中，批量生成片段清单和ffmpeg切片命令，需要时直接切出视频；先出清单再动手，无需显卡，可离线运行。 (Subtitle Keyword Clips · Cut Video by SRT)
 - [多语言字幕交付包](skills/subtitle-language-pack/SKILL.md): 多语言字幕交付包：把同一视频的多个语言SRT与基准语言逐一核对条数、起点和空条，合格的语言才打包并附清单与SHA256；先验收再交付，不翻译不改时间，本地运行，无需显卡，可离线。 (Subtitle Language Pack · Check, Then Zip)
+- [字幕拆分合并](skills/subtitle-split-merge/SKILL.md): 字幕拆分合并：把长SRT字幕按时间拆成几份、截取其中一段或把多份拼成一条时间轴；每条字幕不被切断，每份从零开始，写完回读核对条数和时间；不改文字不翻译，本地运行，无需显卡，可离线。 (Subtitle Split and Merge · SRT Cut, Join)
 - [视频翻译](skills/video-translation-dubbing/SKILL.md): 视频翻译工具：先把视频语音识别成字幕，生成原文译文对照表交给Agent翻译，再输出中英双语字幕、单语字幕，并可用你自己的克隆音色按原时间码配英文等外语，超时台词自动加速并逐句报告。 (Video Translation · Bilingual Subtitles · AI Dubbing)
 
 ## 共同用法

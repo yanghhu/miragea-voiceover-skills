@@ -1,0 +1,15 @@
+# 字幕拆分合并：命令清单
+# 1) 看一份字幕的基本信息（条数、总长、最长间隔）：
+python3 scripts/subtitle_split.py info split_demo/demo_long.srt
+# 2) 每 20 秒一段拆开（真实视频常用 600 即 10 分钟）：
+python3 scripts/subtitle_split.py split split_demo/demo_long.srt -o split_out --every 20
+# 3) 指定切点拆开（10 秒和 25 秒处）：
+python3 scripts/subtitle_split.py split split_demo/demo_long.srt -o split_at --at 10,25
+# 4) 截取 10 秒到 20 秒这一段，从 0 秒重新开始：
+python3 scripts/subtitle_split.py cut split_demo/demo_long.srt -o cut_out --start 0:10 --end 0:20
+# 5) 把两集字幕接成一条时间轴，中间留 1 秒：
+python3 scripts/subtitle_split.py join split_demo/demo_a.srt split_demo/demo_b.srt -o join_out --gap 1
+# 6) 按两集视频的真实时长（秒）拼接：
+python3 scripts/subtitle_split.py join split_demo/demo_a.srt split_demo/demo_b.srt -o join_len --lengths 600,480
+# 7) 没有字幕先识别一份：
+python3 scripts/subtitle_split.py transcribe 你的视频.mp4 -o split_in
