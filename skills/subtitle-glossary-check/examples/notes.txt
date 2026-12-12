@@ -1,0 +1,14 @@
+# 字幕术语校对：词表怎么写、命令怎么跑
+# 词表是 UTF-8 的 CSV，第一行固定为 term,wrong
+#   term  你要的正确写法
+#   wrong 可能出现的错写，多个用 | 隔开，可以留空
+# 1) 只看问题，不改文件：
+python3 scripts/subtitle_glossary.py check 你的字幕.srt 词表.csv
+# 2) 改掉列出的错写和写法不统一，另存为 fixed.srt：
+python3 scripts/subtitle_glossary.py fix 你的字幕.srt 词表.csv -o gloss_out
+# 3) 疑似错写太多或太少，调相似度（默认 0.75，越高越严）：
+python3 scripts/subtitle_glossary.py check 你的字幕.srt 词表.csv --cutoff 0.85
+# 4) 没有字幕先识别一份：
+python3 scripts/subtitle_glossary.py transcribe 你的视频.mp4 -o gloss_in
+# 5) 查识别接口的限制：
+python3 scripts/miragea_audio.py capabilities
