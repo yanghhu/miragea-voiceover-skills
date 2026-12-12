@@ -1,0 +1,13 @@
+# 字幕关键词切片：命令清单
+# 1) 搜关键词，列出片段（只生成清单和 cut.sh，不动视频）：
+python3 scripts/subtitle_clip.py find 你的字幕.srt 转场,关键词 -o clip_out --video 你的视频.mp4
+# 2) 关键词多，写成每行一个词的文本文件：
+python3 scripts/subtitle_clip.py find 你的字幕.srt keywords.txt -o clip_out
+# 3) 每个片段前后多留一点，挨得近的合并得更狠：
+python3 scripts/subtitle_clip.py find 你的字幕.srt 转场 -o clip_out --before 2 --after 3 --gap 5
+# 4) 按正则搜（例如 转场|淡入）：
+python3 scripts/subtitle_clip.py find 你的字幕.srt "转场|淡入" -o clip_out --regex
+# 5) 看过 clip_out/clips.md 后，真正切出片段（需要本机有 ffmpeg）：
+python3 scripts/subtitle_clip.py cut 你的视频.mp4 clip_out/clips.csv -o clip_out/clips
+# 6) 没有字幕先识别一份：
+python3 scripts/subtitle_clip.py transcribe 你的视频.mp4 -o clip_in

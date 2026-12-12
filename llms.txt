@@ -1,6 +1,6 @@
 # Miragea AI 配音与字幕技能合集 (miragea-voiceover-skills)
 
-> 64 个 Agent Skills（SKILL.md 格式）：AI配音、口播配音、电影解说配音、文字转语音、声音克隆、字幕生成、小说推文配音、PPT配音、AI播客、漫剧配音、视频文案提取、AI有声书、叫卖录音、彩铃制作、听写音频、游戏配音、冥想引导、广告配音、视频翻译、睡前故事、景区讲解、英语听力材料、诗歌朗诵配音、文章转语音、IVR语音提示、年会主持串词、AI配音不自然、新闻播报、课文跟读、健身口令、门店广播、会议录音转纪要、转写校对、Agent语音播报、台词分轨导出、旁白字幕对齐、选角试音、读音校对、配音质检、宠物配音、演讲稿试讲、配音核对、文章转视频配音、口播字数计算、视频章节生成、配音授权台账、字幕断句、口播粗剪、字幕格式转换、字幕不同步检查、双语字幕合并、克隆录音体检、配音合成进视频、字幕术语校对。文字稿逐句调用 Miragea 官方客户端生成配音，本地拼成整段 WAV，并输出带时间轴的 SRT 字幕和逐句 manifest.json；音色用账号里的角色（可用本人录音创建私有角色）；已有音视频可识别为 SRT / TXT / JSON。本地只需 Python 3.9+ 标准库、无需显卡；单句字数、限额和计费以 capabilities 实时返回为准。服务：Miragea 开放 API（https://miragea.ai/v1）。
+> 65 个 Agent Skills（SKILL.md 格式）：AI配音、口播配音、电影解说配音、文字转语音、声音克隆、字幕生成、小说推文配音、PPT配音、AI播客、漫剧配音、视频文案提取、AI有声书、叫卖录音、彩铃制作、听写音频、游戏配音、冥想引导、广告配音、视频翻译、睡前故事、景区讲解、英语听力材料、诗歌朗诵配音、文章转语音、IVR语音提示、年会主持串词、AI配音不自然、新闻播报、课文跟读、健身口令、门店广播、会议录音转纪要、转写校对、Agent语音播报、台词分轨导出、旁白字幕对齐、选角试音、读音校对、配音质检、宠物配音、演讲稿试讲、配音核对、文章转视频配音、口播字数计算、视频章节生成、配音授权台账、字幕断句、口播粗剪、字幕格式转换、字幕不同步检查、双语字幕合并、克隆录音体检、配音合成进视频、字幕术语校对。文字稿逐句调用 Miragea 官方客户端生成配音，本地拼成整段 WAV，并输出带时间轴的 SRT 字幕和逐句 manifest.json；音色用账号里的角色（可用本人录音创建私有角色）；已有音视频可识别为 SRT / TXT / JSON。本地只需 Python 3.9+ 标准库、无需显卡；单句字数、限额和计费以 capabilities 实时返回为准。服务：Miragea 开放 API（https://miragea.ai/v1）。
 
 AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV + timed SRT + per-line timing JSON out, via the official Miragea client (generate / recognize). Roles in your account (create a private role from your own recording); speech-to-subtitles for existing media. No GPU.
 
@@ -69,6 +69,7 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [字幕修复](skills/subtitle-repair/SKILL.md): 字幕修复：把打不开、乱码、编号错乱、时间重叠或有空条的SRT字幕读出来逐项列出问题，再写出排好序、重新编号、重叠已让开的干净字幕和改动清单，回读核对，无需显卡，可离线试跑。 (Subtitle Repair · Broken SRT, Overlaps, Garbled Text)
 - [配音合成进视频](skills/video-voiceover-mux/SKILL.md): 配音合成进视频：把配音WAV用ffmpeg放上本地视频，可保留原声并在说话时自动压低，或直接替换原声，画面不重编码，合成前检查时长，合成后核对结果，无需显卡，可离线生成命令。 (Voice-over Muxing · Keep and Duck Original Sound)
 - [字幕术语校对](skills/subtitle-glossary-check/SKILL.md): 字幕术语校对：拿你自己的专有名词词表检查SRT，找出列出的错写、大小写和全半角不统一、疑似错写，只改词表里列出的，时间轴和条数不动；自动字幕校对前先过一遍，无需显卡，可离线运行。 (Subtitle Glossary Check · Fix Terms in SRT)
+- [字幕关键词切片](skills/subtitle-keyword-clips/SKILL.md): 字幕关键词切片：在SRT字幕里搜关键词，按命中的时间点前后留白、合并相邻命中，批量生成片段清单和ffmpeg切片命令，需要时直接切出视频；先出清单再动手，无需显卡，可离线运行。 (Subtitle Keyword Clips · Cut Video by SRT)
 - [视频翻译](skills/video-translation-dubbing/SKILL.md): 视频翻译工具：先把视频语音识别成字幕，生成原文译文对照表交给Agent翻译，再输出中英双语字幕、单语字幕，并可用你自己的克隆音色按原时间码配英文等外语，超时台词自动加速并逐句报告。 (Video Translation · Bilingual Subtitles · AI Dubbing)
 
 ## 共同用法
