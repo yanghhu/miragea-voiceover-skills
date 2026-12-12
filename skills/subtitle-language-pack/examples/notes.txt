@@ -1,0 +1,12 @@
+# 多语言字幕交付包：命令清单
+# 1) 文件夹里的字幕按 名称.语言.srt 命名，例如 ep01.zh-CN.srt、ep01.en.srt、ep01.ja.srt
+# 2) 逐个语言和基准语言核对，只出报告，不动文件：
+python3 scripts/subtitle_pack.py check pack_demo -o pack_check --base zh-CN
+# 3) 时间对得松一点（起点相差 1 秒以内算通过）：
+python3 scripts/subtitle_pack.py check pack_demo -o pack_check --base zh-CN --tol 1.0
+# 4) 只把合格的语言打包：
+python3 scripts/subtitle_pack.py pack pack_demo -o pack_out --base zh-CN
+# 5) 只有提醒（行太宽、读速快）的语言也要带走：
+python3 scripts/subtitle_pack.py pack pack_demo -o pack_out --base zh-CN --allow-warn
+# 6) 没有基准语言字幕，先识别一份：
+python3 scripts/subtitle_pack.py transcribe 你的视频.mp4 -o pack_in --lang zh-CN
