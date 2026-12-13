@@ -1,0 +1,8 @@
+# 字幕转文字稿：命令清单
+# 1) 生成一份像自动字幕的示例 SRT（含音效标记、重复条、长停顿）：
+python3 scripts/subtitle_article.py demo -o article_demo
+# 2) 整理成文字稿（默认停顿 2 秒分段，每段带开始时间）：
+python3 scripts/subtitle_article.py build article_demo/demo_talk.srt -o article_out
+# 3) 不要时间标记，停顿 3 秒才分段：
+python3 scripts/subtitle_article.py build article_demo/demo_talk.srt -o article_out2 --no-time --gap 3
+# 4) 换成自己的：先 transcribe 得到 SRT，再 build
