@@ -1,0 +1,10 @@
+# 字幕说话人标注：命令清单
+# 1) 生成示例访谈字幕和轮次文件：
+python3 scripts/subtitle_speaker.py demo -o speaker_demo
+# 2) 检查轮次文件（是否有读不懂的行、重叠、对照字幕要拆几处）：
+python3 scripts/subtitle_speaker.py check speaker_demo/demo_turns.txt --srt speaker_demo/demo_interview.srt
+# 3) 给字幕标上说话人，跨说话人的一条会在换人处拆开：
+python3 scripts/subtitle_speaker.py label speaker_demo/demo_interview.srt speaker_demo/demo_turns.txt -o speaker_out
+# 4) 换风格（括号或破折号）：
+python3 scripts/subtitle_speaker.py label speaker_demo/demo_interview.srt speaker_demo/demo_turns.txt -o speaker_out2 --style bracket
+# 5) 换成自己的：先 transcribe 得到 SRT，听一遍写好轮次文件，再 label
