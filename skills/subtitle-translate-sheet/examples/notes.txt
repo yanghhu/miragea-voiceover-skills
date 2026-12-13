@@ -1,0 +1,8 @@
+# 字幕翻译对照表：命令清单
+# 1) 生成示例 SRT 和一份已填好译文的对照表：
+python3 scripts/subtitle_translate_sheet.py demo -o sheet_demo
+# 2) 导出对照表（译文列为空，附每条字数上限）：
+python3 scripts/subtitle_translate_sheet.py export sheet_demo/demo_talk.srt -o sheet_out
+# 3) 译文填好后导入，生成沿用原时间轴的新字幕：
+python3 scripts/subtitle_translate_sheet.py import sheet_demo/demo_talk.srt sheet_demo/demo_filled.csv -o sheet_done
+# 4) 换成自己的：先 transcribe 得到 SRT，再 export、填写、import
