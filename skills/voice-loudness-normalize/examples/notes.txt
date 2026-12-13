@@ -1,0 +1,10 @@
+# 配音响度统一：命令清单
+# 1) 生成三段音量故意不同的示例音：
+python3 scripts/voice_loudness.py demo -o loud_demo
+# 2) 测量（响度 LUFS、峰值、相差多少 LU）：
+python3 scripts/voice_loudness.py measure loud_demo -o loud_report
+# 3) 统一到 -16 LUFS，峰值不超过 -1.5 dBFS：
+python3 scripts/voice_loudness.py normalize loud_demo -o loud_out --target -16 --peak -1.5
+# 4) 回头核对是否达标：
+python3 scripts/voice_loudness.py verify loud_out --target -16 --tolerance 1
+# 5) 换成自己的配音：把 loud_demo 换成存放 WAV 的文件夹
