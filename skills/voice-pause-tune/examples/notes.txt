@@ -1,0 +1,11 @@
+# 配音停顿统一：命令清单
+# 1) 生成四段静音长短不一的示例配音：
+python3 scripts/voice_pause.py demo -o pause_demo
+# 2) 先量：每段开头、结尾静音和句中最长停顿：
+python3 scripts/voice_pause.py measure pause_demo -o pause_report
+# 3) 统一：句首留 0.05 秒、句尾留 0.10 秒、句间再加 0.35 秒：
+python3 scripts/voice_pause.py tune pause_demo -o pause_out --lead 0.05 --tail 0.10 --gap 0.35
+# 4) 复核处理后的每一段：
+python3 scripts/voice_pause.py verify pause_out/trimmed
+# 参数记录（数值由你按成片风格自己定，脚本不替任何平台担保）：
+# lead=0.05 tail=0.10 gap=0.35 threshold=-45
