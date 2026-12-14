@@ -1,0 +1,11 @@
+# 配音数字口语读法：命令清单
+# 1) 写出示例文稿（含日期、时间、金额、百分比、电话、混合写法）：
+python3 scripts/voice_spoken.py demo -o spoken_demo
+# 2) 先看：每一处写法会被改成什么读法，什么都不写出：
+python3 scripts/voice_spoken.py scan spoken_demo/script.txt
+# 3) 转换：写出 spoken.txt（配音用）、original.txt（字幕用）、changes.csv、skipped.csv：
+python3 scripts/voice_spoken.py convert spoken_demo/script.txt -o spoken_out
+# 4) 回读核对：spoken.txt 可复现，且除 skipped.csv 登记的混合写法外已无阿拉伯数字：
+python3 scripts/voice_spoken.py verify spoken_demo/script.txt spoken_out
+# 电话里的 1 想读成“幺”：convert 和 scan 加 --yao
+# 配音时用 spoken.txt，字幕时用 original.txt，两份不要混用
