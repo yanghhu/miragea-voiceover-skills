@@ -1,0 +1,12 @@
+# 配音接缝爆音处理：命令清单
+# 1) 生成三段示例配音（故意在非零采样点切开）：
+python3 scripts/voice_seam.py demo -o seam_demo
+# 2) 先看：每个接缝直接拼接的跳变有多大：
+python3 scripts/voice_seam.py check seam_demo
+# 3) 处理：每段头尾 15 毫秒淡入淡出，段间留 0.3 秒，写出 joined.wav 和 seams.csv：
+python3 scripts/voice_seam.py join seam_demo -o seam_out --fade 15 --gap 0.3
+# 4) 核对整轨有没有超过阈值的跳变：
+python3 scripts/voice_seam.py verify seam_demo --joined seam_out/joined.wav
+# 不留间隔、改用交叠：把 --gap 换成 --overlap 20（单位毫秒）
+# 参数记录（数值由你听过再定，脚本不替任何平台担保）：
+# fade=15 gap=0.3 jump=0.05
