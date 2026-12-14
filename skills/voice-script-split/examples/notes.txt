@@ -1,0 +1,11 @@
+# 配音文案分句：命令清单
+# 1) 生成三段示例文案：
+python3 scripts/script_split.py demo -o split_demo
+# 2) 先看：按每行最多 40 个字符会拆成多少行、有没有硬切：
+python3 scripts/script_split.py plan split_demo/demo_script.txt --max 40
+# 3) 拆分：写出 lines/line001.txt 等、lines.csv 和 generate_lines.sh（只生成，不运行）：
+python3 scripts/script_split.py split split_demo/demo_script.txt -o split_out --max 40
+# 4) 核对：各行拼起来必须等于原文：
+python3 scripts/script_split.py verify split_demo/demo_script.txt split_out
+# 参数记录（数值由你按角色和场景自己定，脚本不替任何平台担保）：
+# max=40 min=12 actor-name=我的声音
