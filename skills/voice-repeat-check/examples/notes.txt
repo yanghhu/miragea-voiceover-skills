@@ -1,0 +1,11 @@
+# 配音重复旁白检查：命令清单
+# 1) 写出示例字幕和示例配音轨（合成音，不联网）：
+python3 scripts/voice_repeat.py demo -o repeat_demo
+# 2) 检查：列出完全重复、相近的字幕条和句内重复，写出 repeats.csv、inline.csv、report.md：
+python3 scripts/voice_repeat.py check repeat_demo/cues.srt repeat_demo/dub.wav -o repeat_out
+# 只有字幕、没有配音轨时，省略 WAV 也可以检查文字：
+python3 scripts/voice_repeat.py check repeat_demo/cues.srt -o repeat_text_out
+# 3) 重新比较并和报告核对：
+python3 scripts/voice_repeat.py verify repeat_demo/cues.srt repeat_demo/dub.wav repeat_out
+# 相似度、最短字数、向后比较条数可调：--similar 0.85 --min-chars 4 --window 30
+# 只处理报告里确认多余的句子，重新合成整轨后再检查一遍
