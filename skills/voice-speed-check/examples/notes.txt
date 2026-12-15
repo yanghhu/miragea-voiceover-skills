@@ -1,0 +1,9 @@
+# 配音语速检查：命令清单
+# 1) 写出示例字幕和示例配音轨（合成音，不联网）：
+python3 scripts/voice_speed.py demo -o speed_demo
+# 2) 检查：逐条字幕测量语速，列出偏快、偏慢的句子和建议 speed，写出 speeds.csv、report.md：
+python3 scripts/voice_speed.py check speed_demo/cues.srt speed_demo/dub.wav -o speed_out
+# 3) 重新测量并和报告核对：
+python3 scripts/voice_speed.py verify speed_demo/cues.srt speed_demo/dub.wav speed_out
+# 偏快线、偏慢线、生成时用的 speed 可调：--fast 1.25 --slow 0.8 --base-speed 1.0
+# 只重配报告里的句子（generate 加 --speed 建议值），合回整轨后再检查一遍

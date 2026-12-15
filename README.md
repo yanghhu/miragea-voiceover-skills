@@ -87,6 +87,7 @@ Script in, multi-voice voiceover WAV + timed SRT subtitles + per-line timing JSO
 | [配音文案违禁词检查｜绝对化用语·功效承诺·口播稿自查](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-ad-wordcheck) | Voiceover Ad-Wording Check | 配音前扫描口播稿里的绝对化用语、功效词、保证承诺并原位标记，导出报告，只标记不改字 · Flag risky ad wording in a script before voicing; marks only, no edits |
 | [配音漏配检查｜字幕对轨·漏配句清单·配音拖出字幕](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-gap-check) | Dub Gap Check | 整轨配音交付前逐条核对字幕，找出漏配句、声音偏少和拖出字幕的配音，导出覆盖率报告，只测量不改动 · Check a dub track against its SRT for missing or short voice lines; measures only |
 | [配音重复旁白检查｜重复句清单·句内重复·字幕与声音对照](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-repeat-check) | Dub Repeat Check | 整轨配音交付前读取字幕，找出重复句和一句话里说了两遍的片段，有配音轨时对照两段声音，导出清单，只读不改动 · Find repeated or doubled lines in a dub before delivery |
+| [配音语速检查｜逐句语速测量·偏快偏慢清单·建议speed](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-speed-check) | Dub Speed Check | 整轨配音交付前对照字幕逐条测量每秒说多少字，找出偏快或偏慢的句子并给出重配可试的 speed，只测量不改动 · Find lines spoken too fast or slow in a dub before delivery |
 | [视频翻译｜双语字幕·英文配音·字幕翻译](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/video-translation-dubbing) | Video Translation · Bilingual Subtitles · AI Dubbing | 视频翻译：识别字幕 → Agent 翻译对照表 → 中英双语字幕 → 按原时间码配外语 · Bilingual subtitles and AI dubbing | `skills/video-translation-dubbing` |
 
 每个技能文件夹都包含 `SKILL.md`（完整用法、写稿方法、FAQ）、`README.md`、`examples/` 示例和 `scripts/`（技能主脚本 + `miragea_audio.py` 官方客户端）；新技能还带 `assets/` 封面和流程图。
