@@ -1,0 +1,10 @@
+# 配音文案违禁词检查：命令清单
+# 1) 写出示例文稿和补充词表：
+python3 scripts/voice_adwords.py demo -o adwords_demo
+# 2) 看内置词表（示例清单，不是法律清单）：
+python3 scripts/voice_adwords.py list
+# 3) 检查：原位标记命中句，写出 marked.txt、report.csv、report.md：
+python3 scripts/voice_adwords.py check adwords_demo/script.txt -o adwords_out --words adwords_demo/words.csv
+# 4) 回读核对：去掉标记后与原文一致，标记数与报告一致：
+python3 scripts/voice_adwords.py verify adwords_demo/script.txt adwords_out --words adwords_demo/words.csv
+# 命中只表示这句话需要复核；改稿由你手工完成，改完再检查一遍，再配音
