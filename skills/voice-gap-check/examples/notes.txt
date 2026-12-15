@@ -1,0 +1,9 @@
+# 配音漏配检查：命令清单
+# 1) 写出示例字幕和示例配音轨（合成音，不联网）：
+python3 scripts/voice_gap.py demo -o gap_demo
+# 2) 检查：逐条字幕算覆盖率、起声延迟、超出秒数，写出 coverage.csv、extra_voice.csv、report.md：
+python3 scripts/voice_gap.py check gap_demo/cues.srt gap_demo/dub.wav -o gap_out
+# 3) 重新测量并和报告比对：
+python3 scripts/voice_gap.py verify gap_demo/cues.srt gap_demo/dub.wav gap_out
+# 阈值、覆盖率下限、容差可调：--threshold -45 --min-cover 0.6 --margin 0.3
+# 只重配报告里标出的句子，重新合成整轨后再检查一遍
