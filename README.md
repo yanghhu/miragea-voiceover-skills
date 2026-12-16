@@ -192,3 +192,4 @@ Only clone voices you own or have explicit permission to use, and follow your pl
 
 MIT © 2026 Miragea
 | [角色声音档案核对｜多集配音同一角色同一声线·档案表·生成任务单·角色声音](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-cast-consistency) | Voice Cast Sheet Check | 登记每个角色固定的声音、模式和语速，核对多集剧本的未登记角色与共用声音，按档案写出逐条生成任务单并对照档案查已配好的台词，不判断声音好坏 · One voice per role across episodes, job list and audit |
+| [配音批量产物检查｜逐句配音缺号·空文件·疑似截断·格式不一致](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-batch-audit) | Voice Batch Audit | 逐句配音拼轨前对照句子表检查每个WAV文件，列出缺文件、空文件、全静音、疑似截断、格式不一致和多余文件，并写出待重配序号清单，只读不改 · Find missing, empty and cut-off dubbing files before joining |

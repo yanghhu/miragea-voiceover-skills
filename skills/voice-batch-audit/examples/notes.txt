@@ -1,0 +1,8 @@
+# 配音批量产物检查：命令清单
+# 1) 写出示例句子表和一个带问题的 WAV 文件夹（不联网）：
+python3 scripts/voice_batch.py demo -o batch_demo
+# 2) 检查：缺文件、空文件、全静音、偏短偏长、格式不一致、多余文件：
+python3 scripts/voice_batch.py check batch_demo/lines.txt batch_demo/wavs -o batch_out
+# 3) 重新读回核对报告：
+python3 scripts/voice_batch.py verify batch_demo/lines.txt batch_demo/wavs batch_out
+# 句子表：每行一句，按行号对应 001.wav、002.wav……；文件名规则用 --pattern 改，例如 "line_{n:03d}.wav"
