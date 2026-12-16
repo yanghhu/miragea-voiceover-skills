@@ -1,0 +1,10 @@
+# 配音稿清理：命令清单
+# 1) 写出示例稿（不联网）：
+python3 scripts/voice_clean.py demo -o clean_demo
+# 2) 先看哪些会被清理，不写文件：
+python3 scripts/voice_clean.py scan clean_demo/script.txt
+# 3) 清理并输出 clean.txt、changes.csv、review.csv、report.md：
+python3 scripts/voice_clean.py convert clean_demo/script.txt -o clean_out
+# 4) 重新计算并核对：
+python3 scripts/voice_clean.py verify clean_demo/script.txt clean_out
+# 单位、数字的读法交给 voice_units.py、voice_spoken.py（对应技能）
