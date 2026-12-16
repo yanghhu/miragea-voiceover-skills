@@ -1,0 +1,10 @@
+# 配音单位符号读法：命令清单
+# 1) 写出示例稿（不联网）：
+python3 scripts/voice_units.py demo -o units_demo
+# 2) 先看哪些会被改写，不写文件：
+python3 scripts/voice_units.py scan units_demo/script.txt
+# 3) 改写并输出 spoken.txt、changes.csv、skipped.csv、report.md：
+python3 scripts/voice_units.py convert units_demo/script.txt -o units_out
+# 4) 重新计算并核对：
+python3 scripts/voice_units.py verify units_demo/script.txt units_out
+# 数字、日期、金额、电话的读法交给 voice_spoken.py（voice-number-spoken 技能）
