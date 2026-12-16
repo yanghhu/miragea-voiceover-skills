@@ -1,0 +1,12 @@
+# 角色声音档案核对：命令清单
+# 1) 写出示例角色档案、两集剧本和一份已生成记录（不联网）：
+python3 scripts/voice_cast.py demo -o cast_demo
+# 2) 核对：未登记角色、共用声音、speed 越界、每集每个角色的台词条数：
+python3 scripts/voice_cast.py check cast_demo/cast.csv cast_demo/ep01.txt cast_demo/ep02.txt -o cast_out
+# 3) 档案和剧本没问题后，写出逐条任务表和生成命令（只写不运行）：
+python3 scripts/voice_cast.py plan cast_demo/cast.csv cast_demo/ep01.txt -o cast_plan
+# 4) 重新读回核对任务表：
+python3 scripts/voice_cast.py verify cast_demo/cast.csv cast_demo/ep01.txt -o cast_plan
+# 5) 对照档案核对已经生成过的台词记录：
+python3 scripts/voice_cast.py audit cast_demo/cast.csv cast_demo/jobs_done.csv -o audit_out
+# 剧本每行写成：角色：台词。cast.csv 列：role, actor_name, model, speed, tags, note

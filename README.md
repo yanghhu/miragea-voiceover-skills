@@ -191,3 +191,4 @@ Only clone voices you own or have explicit permission to use, and follow your pl
 ## License
 
 MIT © 2026 Miragea
+| [角色声音档案核对｜多集配音同一角色同一声线·档案表·生成任务单·角色声音](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-cast-consistency) | Voice Cast Sheet Check | 登记每个角色固定的声音、模式和语速，核对多集剧本的未登记角色与共用声音，按档案写出逐条生成任务单并对照档案查已配好的台词，不判断声音好坏 · One voice per role across episodes, job list and audit |
