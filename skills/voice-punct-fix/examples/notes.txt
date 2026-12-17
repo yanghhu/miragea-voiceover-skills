@@ -1,0 +1,10 @@
+# 配音标点规范：命令清单
+# 1) 写出示例稿（不联网）：
+python3 scripts/voice_punct.py demo -o punct_demo
+# 2) 只看会改什么：
+python3 scripts/voice_punct.py scan punct_demo/script.txt
+# 3) 改写：
+python3 scripts/voice_punct.py convert punct_demo/script.txt -o punct_out
+# 4) 回读核对（并确认再跑一遍不再改动）：
+python3 scripts/voice_punct.py verify punct_demo/script.txt punct_out
+# 待人工确认的行在 punct_out/review.csv 里：句末没标点、~ 范围、连续句号

@@ -197,3 +197,4 @@ MIT © 2026 Miragea
 | [配音稿清理｜去表情·网址·话题标签·Markdown符号](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-script-clean) | Voice Script Clean | 配音前把稿子里的表情符号、网址、#话题标签、@提及和Markdown标记清掉，重复标点收成一个，括号内容只列出不乱删，输出清理清单并可核对，本地运行。 |
 | [AI配音标识生成｜AI生成声明·声音授权记录·发布前自查](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-ai-label) | Voice AI Label Maker | 配音发布前按作品信息生成AI生成声明句、简介标注文案、label.json留档记录和声音授权记录卡，并检查已有文案是否带AI标识用词，本地运行。 |
 | [配音英文缩写读法｜GPU·API·CEO字母读音·自定义读法表](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-abbr-spoken) | Voiceover Abbreviation Reader | 配音前把中文文稿里GPU、API、CEO这类全大写英文缩写改成中文字母读音，词表可自定义，混写词只登记不乱改，输出读法表并回读核对，本地运行。 |
+| [配音标点规范｜全半角统一·省略号破折号·引号·句末标点检查](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-punct-fix) | Voiceover Punctuation Fix | 配音前把中文文稿里的半角标点、三个点、双横线、直引号统一成全角规范写法，缺结尾标点和波浪号范围只登记不乱改，输出改动清单并回读核对，本地运行。 |
