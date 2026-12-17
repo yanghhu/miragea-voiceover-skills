@@ -1,0 +1,10 @@
+# 配音英文缩写读法：命令清单
+# 1) 写出示例稿和示例词表（不联网）：
+python3 scripts/voice_abbr.py demo -o abbr_demo
+# 2) 只看会改什么：
+python3 scripts/voice_abbr.py scan abbr_demo/script.txt
+# 3) 改写（可加自己的词表，词表优先）：
+python3 scripts/voice_abbr.py convert abbr_demo/script.txt -o abbr_out --glossary abbr_demo/glossary.csv
+# 4) 回读核对：
+python3 scripts/voice_abbr.py verify abbr_demo/script.txt abbr_out --glossary abbr_demo/glossary.csv
+# 词表是两列 CSV：词,读法（区分大小写）
