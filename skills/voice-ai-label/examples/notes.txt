@@ -1,0 +1,11 @@
+# AI配音标识生成：命令清单
+# 1) 写出示例 info.json（不联网）：
+python3 scripts/voice_label.py demo -o label_demo
+# 2) 生成声明句、简介文案、label.json、授权记录卡：
+python3 scripts/voice_label.py make label_demo/info.json -o label_out
+# 3) 检查已有文案里有没有 AI 标识用词：
+python3 scripts/voice_label.py check label_out/caption.txt
+# 4) 重新计算并核对：
+python3 scripts/voice_label.py verify label_demo/info.json label_out
+# voice_source 取值：self（本人录音）、authorized（需填 authorized_by）、platform（服务提供的预置角色）
+# ai_parts 取值：voice、subtitle、script
