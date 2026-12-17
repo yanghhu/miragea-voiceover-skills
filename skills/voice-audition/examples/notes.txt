@@ -1,0 +1,10 @@
+# 配音音色试听对比：命令清单
+# 1) 写出示例稿和角色表（不联网）：
+python3 scripts/voice_audition.py demo -o audition_demo
+# 2) 生成试听计划（把 actors.csv 换成你账号里真实的角色名）：
+python3 scripts/voice_audition.py plan audition_demo/script.txt audition_demo/actors.csv -o audition_plan --seed 7
+# 3) 检查 audition_plan/generate_audition.sh 后自己运行，音频会放进 audition/ 目录
+# 4) 检查音频是否齐全、角色之间响度差多大：
+python3 scripts/voice_audition.py check audition_plan audition
+# 5) 只看标签 V01、V02……盲听，在 score_sheet.csv 里打 1 到 5 分，然后揭晓：
+python3 scripts/voice_audition.py rank audition_plan

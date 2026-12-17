@@ -109,3 +109,4 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [AI配音标识生成](skills/voice-ai-label/SKILL.md): AI配音标识生成：配音发布前，按作品信息生成AI生成声明句、简介标注文案、label.json留档记录和声音授权记录卡，并检查已有文案是否带AI标识用词，本地运行无需显卡。 (Voice AI Label Maker)
 - [配音英文缩写读法](skills/voice-abbr-spoken/SKILL.md): 配音英文缩写读法：配音前把中文文稿里GPU、API、CEO这类全大写英文缩写改成中文字母读音，自带词表可自定义读法，混写词只登记不乱改，输出读法表并回读核对，本地运行无需显卡。 (Voiceover Abbreviation Reader)
 - [配音标点规范](skills/voice-punct-fix/SKILL.md): 配音标点规范：配音前把中文文稿里的半角逗号问号、三个点、双横线和直引号统一成全角标点，缺结尾标点和波浪号范围只登记不乱改，输出改动清单和待确认清单并回读核对，本地运行无需显卡。 (Voiceover Punctuation Fix)
+- [配音音色试听对比](skills/voice-audition/SKILL.md): 配音音色试听对比：同一稿子在账号多个角色上批量试听，随机打乱标签盲听打分，生成任务单与生成命令、检查音频齐全和响度差、汇总平均分揭晓排名，本地运行无需显卡。 (Voice Audition Kit · Blind Scoring · Pick a Voice)
