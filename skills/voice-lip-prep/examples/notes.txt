@@ -1,0 +1,9 @@
+# 口型同步前素材核对：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_lipprep.py demo -o lip_demo
+# 2) 核对：视频 + 新配音轨（PCM WAV）
+python3 scripts/voice_lipprep.py check lip_demo/scene.mp4 lip_demo/dub_long.wav -o prep_out
+# 3) 核对报告与重新测量一致
+python3 scripts/voice_lipprep.py verify lip_demo/scene.mp4 lip_demo/dub_long.wav prep_out
+# 4) 你用的工具有长度、文件大小上限时，自己填进去，脚本不知道任何工具的限制：
+python3 scripts/voice_lipprep.py check lip_demo/scene.mp4 lip_demo/dub_ok.wav -o prep_out2 --max-minutes 30 --max-gb 2
