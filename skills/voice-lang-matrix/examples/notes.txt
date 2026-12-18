@@ -1,0 +1,10 @@
+# 多语言配音版本核对：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_langs.py demo -o langs_demo
+# 2) 核对：源字幕 + 每种语言一个文件夹（里面是按字幕序号命名的逐句配音 WAV）：
+python3 scripts/voice_langs.py check langs_demo/cues.srt langs_demo/langs -o langs_out
+# 3) 看汇总和待处理清单：
+cat langs_out/report.md
+cat langs_out/redo_by_lang.txt
+# 4) 重配后再核对，并确认报告与文件一致：
+python3 scripts/voice_langs.py verify langs_demo/cues.srt langs_demo/langs langs_out
