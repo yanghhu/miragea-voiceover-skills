@@ -1,0 +1,9 @@
+# 配音时长对齐检查：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_slot.py demo -o slot_demo
+# 2) 检查：字幕 + 逐句配音文件夹（文件名里的第一个数字对应字幕序号）
+python3 scripts/voice_slot.py check slot_demo/cues.srt slot_demo/clips -o slot_out
+# 3) 核对报告与重新测量一致
+python3 scripts/voice_slot.py verify slot_demo/cues.srt slot_demo/clips slot_out
+# 4) 看 slot_out/redo.txt，把建议 speed 带进重配命令，例如：
+python3 scripts/miragea_audio.py generate --text "先看第一个问题，配音为什么比原片长。" --actor-name 我的声音 --format wav --speed 1.47 --wait --output clips/002.wav

@@ -199,3 +199,4 @@ MIT © 2026 Miragea
 | [配音英文缩写读法｜GPU·API·CEO字母读音·自定义读法表](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-abbr-spoken) | Voiceover Abbreviation Reader | 配音前把中文文稿里GPU、API、CEO这类全大写英文缩写改成中文字母读音，词表可自定义，混写词只登记不乱改，输出读法表并回读核对，本地运行。 |
 | [配音标点规范｜全半角统一·省略号破折号·引号·句末标点检查](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-punct-fix) | Voiceover Punctuation Fix | 配音前把中文文稿里的半角标点、三个点、双横线、直引号统一成全角规范写法，缺结尾标点和波浪号范围只登记不乱改，输出改动清单并回读核对，本地运行。 |
 | [配音音色试听对比｜同稿多角色盲听打分·任务单·响度检查·汇总排名](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-audition) | Voice Audition Kit | 同一份试听稿让账号里多个角色各念一遍，随机标签盲听打分，生成任务单和只写不运行的生成命令，检查音频齐全与响度差，汇总平均分揭晓排名，本地运行。 |
+| [配音时长对齐检查｜逐句配音比字幕长还是短·建议speed·重配清单](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-slot-fit) | Dub Slot Fit Check | 逐句配音文件对照原字幕时间槽，测有声长度，标出偏长、偏长但可借空隙、偏短和缺文件，给出建议 speed 与重配清单，拼轨和对口型前自查，只测量不调接口。 | 视频翻译配音、短剧出海、课程本地化 |
