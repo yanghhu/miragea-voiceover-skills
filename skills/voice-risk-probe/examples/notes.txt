@@ -1,0 +1,10 @@
+# 配音发音风险抽查：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_probe.py demo -o probe_demo
+# 2) 从稿子里抽出风险片段，写探测句和命令清单：
+python3 scripts/voice_probe.py scan probe_demo/script.txt -o probe_out --max 24 --voice 我的声音
+# 3) 按 probe_out/probe_jobs.sh 里的命令生成并识别（需要 Key，会计费，先抽少量），识别文本放进 heard/probe_001.txt ...
+# 4) 对照：
+python3 scripts/voice_probe.py compare probe_out probe_demo/heard_bad -o probe_report
+# 5) 报告与重新对照一致：
+python3 scripts/voice_probe.py verify probe_out probe_demo/heard_bad probe_report

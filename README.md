@@ -201,3 +201,4 @@ MIT © 2026 Miragea
 | [配音音色试听对比｜同稿多角色盲听打分·任务单·响度检查·汇总排名](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-audition) | Voice Audition Kit | 同一份试听稿让账号里多个角色各念一遍，随机标签盲听打分，生成任务单和只写不运行的生成命令，检查音频齐全与响度差，汇总平均分揭晓排名，本地运行。 |
 | [配音时长对齐检查｜逐句配音比字幕长还是短·建议speed·重配清单](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-slot-fit) | Dub Slot Fit Check | 逐句配音文件对照原字幕时间槽，测有声长度，标出偏长、偏长但可借空隙、偏短和缺文件，给出建议 speed 与重配清单，拼轨和对口型前自查，只测量不调接口。 | 视频翻译配音、短剧出海、课程本地化 |
 | [口型同步前素材核对｜视频与配音轨等长·开头结尾静音·削波检查](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-lip-prep) | Lip-Sync Prep Check | 读取视频文件头时长，核对新配音轨是否等长、开头结尾静音、削波、采样率，对口型工具上限由你自己填，只读不改文件、不调接口。 | 视频翻译配音、短剧出海、广告本地化 |
+| [配音发音风险抽查｜英文缩写·长数字·日期单位·多音词读错提前发现](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-risk-probe) | Voiceover Pronunciation Probe | 配音前从稿子里挑出英文、长数字、日期、单位、多音词，切成短探测句并列好生成与识别命令，配音后对照识别文本，只回听没对上的几条；脚本不联网。 | 口播、视频配音、有声内容、交付前质检 |
