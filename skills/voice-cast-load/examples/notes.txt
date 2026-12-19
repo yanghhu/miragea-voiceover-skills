@@ -1,0 +1,7 @@
+# 对白角色台词量统计：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_castload.py demo -o cast_demo
+# 2) 统计每个角色的行数、字数、占比和估算时长，并列出提醒：
+python3 scripts/voice_castload.py check cast_demo/cast.txt -o cast_out --roles cast_demo/roles.txt
+# 3) 核对统计与台词本一致：
+python3 scripts/voice_castload.py verify cast_demo/cast.txt -o cast_out
