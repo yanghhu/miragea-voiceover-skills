@@ -1,0 +1,10 @@
+# 对白情绪节奏核对：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_arc.py demo -o arc_demo
+# 2) 看情绪曲线：每句标 [强度]，一条命令看整场：
+python3 scripts/voice_arc.py check arc_demo/scene.txt -o arc_out
+# 3) 看报告和每句一条的强度条：
+cat arc_out/report.md
+# 4) 按强度映射 speed 与语气标签，只写命令清单，不运行：
+python3 scripts/voice_arc.py plan arc_demo/scene.txt arc_demo/intensity_map.csv arc_demo/roles.csv -o arc_plan
+python3 scripts/voice_arc.py verify arc_demo/scene.txt arc_demo/intensity_map.csv arc_demo/roles.csv -o arc_plan
