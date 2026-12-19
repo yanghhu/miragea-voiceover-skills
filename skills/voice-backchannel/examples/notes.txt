@@ -1,0 +1,9 @@
+# 对白附和语规划：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_backchannel.py demo -o bc_demo
+# 2) 找出一个人连说太久、没人接话的地方：
+python3 scripts/voice_backchannel.py check bc_demo/talk.txt -o bc_out
+# 3) 生成插入了附和语的新台词本和只列不跑的生成命令：
+python3 scripts/voice_backchannel.py plan bc_demo/talk.txt -o bc_plan
+# 4) 核对原台词一字未动：
+python3 scripts/voice_backchannel.py verify bc_demo/talk.txt -o bc_plan
