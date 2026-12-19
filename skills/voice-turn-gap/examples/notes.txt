@@ -1,0 +1,9 @@
+# 对白接话间隔核对：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_turn.py demo -o turn_demo
+# 2) 量每一次接话的间隔，列出抢话、冷场、连说：
+python3 scripts/voice_turn.py check turn_demo/scene.srt -o turn_out
+# 3) 看逐条间隔表和报告：
+cat turn_out/timeline.txt
+# 4) 改过字幕后回读核对：
+python3 scripts/voice_turn.py verify turn_demo/scene.srt -o turn_out
