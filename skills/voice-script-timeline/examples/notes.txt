@@ -1,0 +1,7 @@
+# 台词本估算时间轴：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_timeline.py demo -o tl_demo
+# 2) 台词本 -> 估算字幕和总时长：
+python3 scripts/voice_timeline.py plan tl_demo/script.txt -o tl_out
+# 3) 核对字幕文字与台词本逐行相同：
+python3 scripts/voice_timeline.py verify tl_demo/script.txt -o tl_out
