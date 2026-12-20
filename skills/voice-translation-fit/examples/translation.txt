@@ -1,0 +1,5 @@
+# 开始-结束 | 原文 | 译文
+0.0-3.0 | 今天我们来看一下社区的冬季用电安全。 | Today we take a look at winter electrical safety in our community, including heaters, power strips and old wiring.
+3.0-5.0 | 先说取暖器。 | Heaters first.
+5.0-9.0 | 不要贴着窗帘放，也不要用它烘衣服。 | Keep them away from curtains, and never dry clothes on them.
+9.0-14.0 | 出门前，把电源拔掉。 | OK.

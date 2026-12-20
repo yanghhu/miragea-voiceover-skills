@@ -1,0 +1,7 @@
+# 配音译文时长预算核对：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_tfit.py demo -o tfit_demo
+# 2) 逐条核对译文能不能放进原句的时间窗口：
+python3 scripts/voice_tfit.py check tfit_demo/translation.txt -o tfit_out
+# 3) 核对统计与翻译表一致：
+python3 scripts/voice_tfit.py verify tfit_demo/translation.txt -o tfit_out
