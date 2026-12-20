@@ -1,0 +1,7 @@
+# 小说角色表草稿：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_castdraft.py demo -o draft_demo
+# 2) 从小说里找出说话人，生成角色表草稿：
+python3 scripts/voice_castdraft.py scan draft_demo/novel.txt -o draft_out
+# 3) 核对草稿里的名字都在小说里：
+python3 scripts/voice_castdraft.py verify draft_demo/novel.txt -o draft_out
