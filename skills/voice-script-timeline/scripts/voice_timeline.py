@@ -13,7 +13,7 @@ Outputs: draft.srt (estimated subtitles), timeline.csv, report.md (total time, l
 """
 import argparse, csv, os, re, sys
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 PAUSE = {"，": 0.25, ",": 0.25, "、": 0.15, "；": 0.35, ";": 0.35, "：": 0.25, ":": 0.25, "。": 0.45, ".": 0.45, "！": 0.45, "!": 0.45, "？": 0.45, "?": 0.45, "…": 0.6, "—": 0.3}
 SPLIT = re.compile(r"^\s*([^：:\s]{1,12})[：:]\s*(.+)$")
 SKIP = re.compile(r"[\s，,、；;：:。.！!？?…—\-“”\"'‘’（）()《》【】]")
@@ -21,6 +21,16 @@ SKIP = re.compile(r"[\s，,、；;：:。.！!？?…—\-“”\"'‘’（）(
 
 class Err(Exception):
     pass
+
+
+def safe(v):
+    """Neutralise spreadsheet formula prefixes (= + - @) in text written to CSV."""
+    v = str(v)
+    return "'" + v if v[:1] in ("=", "+", "-", "@", "\t", "\r") else v
+
+
+def md_safe(v):
+    return re.sub(r"([\\`*_{}\[\]()#+!|<>~&])", r"\\\1", v)
 
 
 def parse(text):
@@ -81,13 +91,13 @@ def write_all(a, items):
         w = csv.writer(f)
         w.writerow(["n", "speaker", "start_s", "end_s", "est_seconds", "chars", "text"])
         for r in items:
-            w.writerow([r["n"], r["who"], r["start"], r["end"], round(r["end"] - r["start"], 2), r["chars"], r["text"]])
+            w.writerow([r["n"], safe(r["who"]), r["start"], r["end"], round(r["end"] - r["start"], 2), r["chars"], safe(r["text"])])
     total = items[-1]["end"]
     longest = sorted(items, key=lambda r: r["end"] - r["start"], reverse=True)[:3]
     md = ["# 台词本估算时间轴报告", "", "共 %d 行，估算总时长约 %.1f 秒（%d 分 %02d 秒）。参数：每秒 %.1f 字，行间空隙 %.2f 秒，每行至少 %.1f 秒。" % (
         len(items), total, int(total) // 60, int(total) % 60, a.cps, a.gap, a.min_dur), "",
         "最长的 3 行：", ""]
-    md += ["- 第 %d 行 约 %.1f 秒：%s" % (r["n"], r["end"] - r["start"], r["text"][:30]) for r in longest]
+    md += ["- 第 %d 行 约 %.1f 秒：%s" % (r["n"], r["end"] - r["start"], md_safe(r["text"][:30])) for r in longest]
     md += ["", "这是按字数和标点估算的时间，不是实测。生成配音后，用真实音频时长替换，再核对。"]
     open(os.path.join(a.output, "report.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
 

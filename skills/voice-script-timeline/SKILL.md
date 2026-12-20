@@ -1,13 +1,13 @@
 ---
 name: "voice-script-timeline"
 description: "台词本估算时间轴、配音前估算时长和字幕草稿的文字技能：给做视频配音、对白广播剧、有声内容和口播的人用，解决“还没生成音频，不知道这段稿子要说多久、字幕时间轴没法先排”的问题；`plan` 读台词本（每行一句，可写“角色：台词”），按字数和标点停顿估算每句起止时间，输出 draft.srt（估算字幕）、timeline.csv、report.md（总时长和最长的句子）；`verify` 核对字幕文字与台词本逐行相同、时间递增；估算只是起点，生成真实配音后要用实际时长替换。脚本只做文字处理，不听音频，不联网，不调用接口；之后按账号里的角色逐句生成配音才需要 Key。本地需要 Python 3.9+ 标准库，无需显卡。适用于 Claude Code、Codex、OpenClaw、Cursor、WorkBuddy。Estimate a script's timeline and subtitle draft before generating audio."
-version: "1.0.0"
+version: "1.0.1"
 display_name: "台词本估算时间轴｜配音前按字数和标点估算每句起止时间，提前生成字幕草稿和总时长"
 display_name_en: "Script Timeline Estimator"
 description_zh: "台词本估算时间轴：给做视频配音、对白广播剧和有声内容的人，配音之前按字数和标点估出每句起止时间，提前写出字幕草稿和总时长，生成真实音频后再核对替换，整个过程不联网，无需显卡。"
 description_en: "Script timeline estimator: before any audio exists, turn a script into an estimated subtitle draft and total running time from character counts and punctuation pauses, then replace it with real durations after generation. Offline text work only."
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   author: "Miragea"
   homepage: "https://miragea.ai"
   requires: "Python 3.9+（仅标准库，无需显卡）, MIRAGEA_API_KEY"
@@ -121,7 +121,7 @@ python3 scripts/voice_timeline.py plan 我的台词本.txt -o tl_out --cps 4.2
 
 ```text
 $ python3 scripts/voice_timeline.py selftest
-已写出示例：/tmp/tmpse9nq60w/script.txt（虚构的两人对话）
+已写出示例：/tmp/tmp56aphhcl/script.txt（虚构的两人对话）
 核对通过：6 条文字与台词本逐行相同，时间递增，与重新估算一致
 selftest ok
 
@@ -227,6 +227,7 @@ $ cat tl_out/draft.srt
 
 ## 限制与注意事项
 
+- 写入 timeline.csv 的文字若以 = + - @ 开头，会在前面加一个英文单引号，避免表格软件把它当公式；report.md 里的特殊符号会加反斜杠转义。
 - 只按字数和标点估算，不理解语气，也不会听音频；多音字、数字读法、语速都会影响真实时长。
 - 英文、数字按字符计数，估得会偏差较大，请自己调 `--cps` 并核对。
 - 每行必须是一句或一小段，太长的行请先拆开。
