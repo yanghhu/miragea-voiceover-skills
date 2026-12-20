@@ -1,0 +1,7 @@
+# 小说对白分角色标注：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_roles.py demo -o roles_demo
+# 2) 把小说拆成旁白和对白，并标出每句对白是谁说的：
+python3 scripts/voice_roles.py scan roles_demo/novel.txt --cast roles_demo/cast.txt -o roles_out
+# 3) 核对各行拼回去与小说一致：
+python3 scripts/voice_roles.py verify roles_demo/novel.txt --cast roles_demo/cast.txt -o roles_out
