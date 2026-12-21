@@ -1,0 +1,7 @@
+# 口播稿口语化检查：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_colloq.py demo -o colloq_demo
+# 2) 台词本 -> 书面腔提示：
+python3 scripts/voice_colloq.py check colloq_demo/script.txt -o colloq_out
+# 3) 核对提示与台词本原文一致：
+python3 scripts/voice_colloq.py verify colloq_demo/script.txt -o colloq_out

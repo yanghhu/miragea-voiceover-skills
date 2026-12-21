@@ -211,3 +211,4 @@ MIT © 2026 Miragea
 | [小说对白分角色标注｜小说多角色配音前把旁白和对白拆开，按旁白里的某某说标出每句是谁说的，待确认的单独列出](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-novel-roles) | Novel Dialogue Role Tagger | 按引号拆旁白和对白，依角色表标出每句说话人，输出角色：台词清单和待确认表；脚本不联网。 | 小说多角色配音、有声书分角色、广播剧台词本整理 |
 | [小说角色表草稿生成｜小说多角色配音前从原文找出谁在说话、各说几次，自动列出角色表草稿等你修改](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-cast-draft) | Novel Cast List Drafter | 从对白旁边的“某某说”找出名字，统计说话次数，写出角色表草稿；脚本不联网。 | 小说角色提取、有声书角色表、小说多角色配音 |
 | [台词本估算时间轴｜配音前按字数和标点估算每句起止时间，提前生成字幕草稿和总时长](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-script-timeline) | Script Timeline Estimator | 按字数和标点估出每句起止时间，写出估算字幕和总时长；脚本不联网。 | 配音时长估算、字幕草稿生成、稿子要说多久 |
+| [口播稿口语化检查｜配音前查书面腔：句子太长、因此然而此外、的字串、分号和括号](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-colloquial-check) | Spoken Style Checker | 查出稿子里过长句和书面连接词并给口语说法，不改台词；脚本不联网。 | 口播稿口语化、配音稿太书面、书面语改口语 |
