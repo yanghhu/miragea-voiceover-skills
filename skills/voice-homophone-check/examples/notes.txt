@@ -1,0 +1,7 @@
+# 口播同音词检查：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_homo.py demo -o homo_demo
+# 2) 台词本 -> 听感易混的词：
+python3 scripts/voice_homo.py check homo_demo/script_a.txt -o homo_out
+# 3) 核对结果与台词本原文一致：
+python3 scripts/voice_homo.py verify homo_demo/script_a.txt -o homo_out

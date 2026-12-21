@@ -214,3 +214,4 @@ MIT © 2026 Miragea
 | [口播稿口语化检查｜配音前查书面腔：句子太长、因此然而此外、的字串、分号和括号](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-colloquial-check) | Spoken Style Checker | 查出稿子里过长句和书面连接词并给口语说法，不改台词；脚本不联网。 | 口播稿口语化、配音稿太书面、书面语改口语 |
 | [口播开头钩子检查｜配音前查开头三秒：套话、第一句时长、提问数字反常识钩子](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-hook-check) | Opening Hook Checker | 查开头套话、估算第一句几秒说完并标出钩子类型，不改台词；脚本不联网。 | 口播开头怎么写、短视频黄金三秒口播、第一句几秒说完 |
 | [口播结尾行动号召检查｜配音前查结尾：一次要几个动作、最后一句时长、收尾套话](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-cta-check) | Closing CTA Checker | 查结尾要了几种动作、估算最后一句几秒说完并标出收尾套话，不改台词；脚本不联网。 | 口播结尾怎么写、短视频结尾引导关注、口播结尾话术 |
+| [口播同音词检查｜配音前查公示公式、权利权力这类听起来一样的词](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-homophone-check) | Homophone Checker | 按内置词表找出听感易混的同音词，标出行号和上下文，不改台词；脚本不联网。 | 口播稿同音词、配音同音字听错、配音前检查错别字 |
