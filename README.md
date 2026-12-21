@@ -213,3 +213,4 @@ MIT © 2026 Miragea
 | [台词本估算时间轴｜配音前按字数和标点估算每句起止时间，提前生成字幕草稿和总时长](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-script-timeline) | Script Timeline Estimator | 按字数和标点估出每句起止时间，写出估算字幕和总时长；脚本不联网。 | 配音时长估算、字幕草稿生成、稿子要说多久 |
 | [口播稿口语化检查｜配音前查书面腔：句子太长、因此然而此外、的字串、分号和括号](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-colloquial-check) | Spoken Style Checker | 查出稿子里过长句和书面连接词并给口语说法，不改台词；脚本不联网。 | 口播稿口语化、配音稿太书面、书面语改口语 |
 | [口播开头钩子检查｜配音前查开头三秒：套话、第一句时长、提问数字反常识钩子](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-hook-check) | Opening Hook Checker | 查开头套话、估算第一句几秒说完并标出钩子类型，不改台词；脚本不联网。 | 口播开头怎么写、短视频黄金三秒口播、第一句几秒说完 |
+| [口播结尾行动号召检查｜配音前查结尾：一次要几个动作、最后一句时长、收尾套话](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-cta-check) | Closing CTA Checker | 查结尾要了几种动作、估算最后一句几秒说完并标出收尾套话，不改台词；脚本不联网。 | 口播结尾怎么写、短视频结尾引导关注、口播结尾话术 |

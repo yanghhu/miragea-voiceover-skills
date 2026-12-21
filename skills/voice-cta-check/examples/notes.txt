@@ -1,0 +1,7 @@
+# 口播结尾行动号召检查：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_cta.py demo -o cta_demo
+# 2) 台词本 -> 结尾动作数量、最后一句时长、收尾套话：
+python3 scripts/voice_cta.py check cta_demo/script_a.txt -o cta_out
+# 3) 核对结果与台词本原文一致：
+python3 scripts/voice_cta.py verify cta_demo/script_a.txt -o cta_out
