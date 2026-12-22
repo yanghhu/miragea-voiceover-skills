@@ -1,0 +1,9 @@
+# 配音抽听清单：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_spot.py demo -o spot_demo
+# 2) 台词本 -> 抽听清单（只读文字，不听音频）：
+python3 scripts/voice_spot.py pick spot_demo/script.txt --names spot_demo/names.txt -o spot_out
+# 3) 核对清单与台词本一字不差：
+python3 scripts/voice_spot.py verify spot_demo/script.txt spot_out
+# 4) 听完把标成重配的行整理出来：
+python3 scripts/voice_spot.py redo spot_out
