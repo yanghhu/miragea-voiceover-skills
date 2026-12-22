@@ -1,0 +1,7 @@
+# 口播连读卡顿检查：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_stutter.py demo -o stutter_demo
+# 2) 台词本 -> 可能读卡的位置：
+python3 scripts/voice_stutter.py check stutter_demo/script_a.txt -o stutter_out
+# 3) 核对结果与台词本原文一致：
+python3 scripts/voice_stutter.py verify stutter_demo/script_a.txt -o stutter_out

@@ -215,3 +215,4 @@ MIT © 2026 Miragea
 | [口播开头钩子检查｜配音前查开头三秒：套话、第一句时长、提问数字反常识钩子](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-hook-check) | Opening Hook Checker | 查开头套话、估算第一句几秒说完并标出钩子类型，不改台词；脚本不联网。 | 口播开头怎么写、短视频黄金三秒口播、第一句几秒说完 |
 | [口播结尾行动号召检查｜配音前查结尾：一次要几个动作、最后一句时长、收尾套话](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-cta-check) | Closing CTA Checker | 查结尾要了几种动作、估算最后一句几秒说完并标出收尾套话，不改台词；脚本不联网。 | 口播结尾怎么写、短视频结尾引导关注、口播结尾话术 |
 | [口播同音词检查｜配音前查公示公式、权利权力这类听起来一样的词](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-homophone-check) | Homophone Checker | 按内置词表找出听感易混的同音词，标出行号和上下文，不改台词；脚本不联网。 | 口播稿同音词、配音同音字听错、配音前检查错别字 |
+| [口播连读卡顿检查｜配音前查在库库存这类叠字、连读和无标点长串](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-stutter-check) | Stutter Risk Checker | 找出相邻叠字、三连同字、词语重复和无标点长串，标出行号和上下文，不改台词；脚本不联网。 | AI配音卡顿怎么办、配音叠字读不顺、配音前检查口播稿 |
