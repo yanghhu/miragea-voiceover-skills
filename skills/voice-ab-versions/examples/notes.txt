@@ -1,0 +1,7 @@
+# 口播多版本A/B对照：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_abver.py demo -o ab_demo
+# 2) 台词本 + 版本表 -> 任务单（只写不运行）：
+python3 scripts/voice_abver.py plan ab_demo/script.txt ab_demo/versions.csv -o ab_plan --voice 我的声音一号
+# 3) 核对每个版本的台词与原文一致：
+python3 scripts/voice_abver.py verify ab_demo/script.txt ab_plan
