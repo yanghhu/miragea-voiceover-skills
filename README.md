@@ -218,3 +218,4 @@ MIT © 2026 Miragea
 | [口播连读卡顿检查｜配音前查在库库存这类叠字、连读和无标点长串](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-stutter-check) | Stutter Risk Checker | 找出相邻叠字、三连同字、词语重复和无标点长串，标出行号和上下文，不改台词；脚本不联网。 | AI配音卡顿怎么办、配音叠字读不顺、配音前检查口播稿 |
 | [口播多版本A/B对照｜同一角色只改语速和语气，排出盲听评分表](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-ab-versions) | Voiceover A/B Versions Planner | 同一角色、同一台词本，只改语速、模式和语气标签排出多个版本，生成盲听评分表和只写不运行的生成命令；脚本不联网。 | AI配音多版本对比、口播配音A/B测试、带货口播不同语速对比 |
 | [配音抽听清单｜听成品前先挑出最该听的几句](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-spot-listen) | Voiceover Spot-Listen List | 读台词本按首尾句、数字价格、品牌人名、英文字母、易读错的词和长句挑出最该先听的行，生成可填的抽听清单；脚本只读文字，不联网，不改台词。 | AI配音校对、配音后怎么检查读错、口播数字价格读错检查 |
+| [口播否定词检查｜配音前找出容易听反的句子](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-negation-check) | Voiceover Negation Check | 读台词本按双重否定、一行多个否定词、不少于不超过加数字列出容易听反的行，附改写思路；脚本只读文字，不联网，不改台词。 | 配音稿双重否定、不少于不超过口播怎么读、配音前检查口播稿 |

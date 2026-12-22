@@ -1,0 +1,7 @@
+# 口播否定词检查：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_neg.py demo -o neg_demo
+# 2) 台词本 -> 否定词检查（只读文字，不改台词）：
+python3 scripts/voice_neg.py check neg_demo/script.txt -o neg_out
+# 3) 核对清单与台词本一字不差：
+python3 scripts/voice_neg.py verify neg_demo/script.txt neg_out
