@@ -1,0 +1,7 @@
+# 口播关键词重点标注：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_kw.py demo -o kw_demo
+# 2) 台词本 + 关键词表，检查位置、次数、是否出现：
+python3 scripts/voice_kw.py check kw_demo/script.txt kw_demo/keywords.txt -o kw_out
+# 3) 核对标注文件与台词本一致：
+python3 scripts/voice_kw.py verify kw_demo/script.txt kw_out
