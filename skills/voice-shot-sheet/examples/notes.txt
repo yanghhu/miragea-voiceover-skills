@@ -1,0 +1,7 @@
+# 分镜配音对照表：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_shot.py demo -o shot_demo
+# 2) 分镜表生成镜头编号台词本和提示：
+python3 scripts/voice_shot.py build shot_demo/shots.csv -o shot_out
+# 3) 核对台词本与分镜表一字不差：
+python3 scripts/voice_shot.py verify shot_demo/shots.csv shot_out
