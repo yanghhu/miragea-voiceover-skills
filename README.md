@@ -221,3 +221,4 @@ MIT © 2026 Miragea
 | [口播否定词检查｜配音前找出容易听反的句子](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-negation-check) | Voiceover Negation Check | 读台词本按双重否定、一行多个否定词、不少于不超过加数字列出容易听反的行，附改写思路；脚本只读文字，不联网，不改台词。 | 配音稿双重否定、不少于不超过口播怎么读、配音前检查口播稿 |
 | [口播语速校准｜用计时样本换算字数与时长](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-rate-calibrate) | Voiceover Speaking Rate Calibration | 用几句自己计过时的话算出每秒多少字，再换算目标秒数能放多少字、整份台词本念多久、超了删多少；脚本不联网，不改台词。 | 口播30秒多少字、口播时长换算字数、配音稿字数时长估算 |
 | [口播关键词重点标注｜查位置次数并标出重点](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-keyword-emphasis) | Voiceover Keyword Emphasis Check | 配音前检查必说的关键词有没有说到、说了几次、第一次出现得早不早，并用【】标出重点位置；脚本不联网，不改台词。 | 口播关键词检查、口播重点词怎么强调、字幕关键词放大 |
+| [直播问答标准语音｜高频问答做成编号句条](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-live-qa) | Live-Stream FAQ Voice Sheet | 把直播间高频问答整理成问句答句编号句条，查空答案、过长答句和会过期的口径；脚本不联网，不改文字。 | 直播问答标准语音、直播间高频问答配音、客服话术配音 |

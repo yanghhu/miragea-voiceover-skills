@@ -1,0 +1,7 @@
+# 直播问答标准语音：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_qa.py demo -o qa_demo
+# 2) 问答表生成编号句条、台词本和提示：
+python3 scripts/voice_qa.py build qa_demo/qa.csv -o qa_out --today 2026-12-23
+# 3) 核对台词本与问答表一字不差：
+python3 scripts/voice_qa.py verify qa_demo/qa.csv qa_out
