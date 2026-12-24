@@ -1,0 +1,9 @@
+# 视频章节时间戳：命令清单
+# 1) 有视频或音频：识别成带时间的字幕（需要 Key；先加 --dry-run 可离线看流程）：
+python3 scripts/voice_chapters.py transcribe 我的视频.mp4 -o chap_in
+# 2) 示例数据（不联网）：
+python3 scripts/voice_chapters.py demo -o chap_demo
+# 3) 字幕 + 章节表 生成章节列表：
+python3 scripts/voice_chapters.py build chap_demo/subs.srt chap_demo/chapters.txt -o chap_out
+# 4) 核对列表时间与字幕一致：
+python3 scripts/voice_chapters.py verify chap_demo/subs.srt chap_demo/chapters.txt chap_out
