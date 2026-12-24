@@ -1,0 +1,9 @@
+# 配音画面提示点对照表：命令清单
+# 1) 有视频或音频：识别成带时间的字幕（需要 Key；先加 --dry-run 可离线看流程）：
+python3 scripts/voice_cues.py transcribe 我的配音.wav -o cue_in
+# 2) 示例数据（不联网）：
+python3 scripts/voice_cues.py demo -o cue_demo
+# 3) 字幕 + 画面提示表 生成对照表：
+python3 scripts/voice_cues.py build cue_demo/subs.srt cue_demo/cues.txt -o cue_out
+# 4) 核对对照表时间与字幕一致：
+python3 scripts/voice_cues.py verify cue_demo/subs.srt cue_demo/cues.txt cue_out

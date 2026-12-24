@@ -224,3 +224,4 @@ MIT © 2026 Miragea
 | [直播问答标准语音｜高频问答做成编号句条](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-live-qa) | Live-Stream FAQ Voice Sheet | 把直播间高频问答整理成问句答句编号句条，查空答案、过长答句和会过期的口径；脚本不联网，不改文字。 | 直播问答标准语音、直播间高频问答配音、客服话术配音 |
 | [分镜配音对照表｜每镜台词放不放得下](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-shot-sheet) | Shot Voice Sheet | 把镜头秒数、画面和台词放进一张表，估算每镜台词放不放得下，查超时、没留白和一镜多句；脚本不联网，不改文字。 | 分镜配音对照表、短视频按镜头配音、广告口播分镜 |
 | [视频章节时间戳生成｜字幕转章节列表](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-chapter-stamps) | Video Chapter Stamps | 用带时间的字幕和章节表生成可粘贴到视频说明的章节列表，查 00:00 开头、至少三章、每章 10 秒；脚本不联网，不改字幕。 | 视频章节时间戳生成、字幕转章节、YouTube章节怎么加 |
+| [配音画面提示点对照表｜先配音后排画面](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-cue-sheet) | Voice-over Picture Cue Sheet | 用带时间的字幕和画面提示表算出每个画面的秒、帧号和时间码，查没找到和挤在一起的画面；脚本不联网，不改字幕。 | 配音画面提示点对照表、先配音后排画面、字幕生成画面时间码 |
