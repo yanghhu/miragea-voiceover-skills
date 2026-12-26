@@ -1,0 +1,10 @@
+# 字幕提前量调整：命令清单
+# 1) 有视频或音频：识别成带时间的字幕（需要 Key；先加 --dry-run 可离线看流程）：
+python3 scripts/subtitle_lead.py transcribe 我的视频.mp4 -o lead_in
+# 2) 示例数据（不联网）：
+python3 scripts/subtitle_lead.py demo -o lead_demo
+# 3) 先检查问题，再调整：
+python3 scripts/subtitle_lead.py check lead_demo/subs.srt
+python3 scripts/subtitle_lead.py tune lead_demo/subs.srt -o lead_out --lead 0.15 --hold 0.15
+# 4) 核对文字没变、时间只在范围内移动：
+python3 scripts/subtitle_lead.py verify lead_demo/subs.srt lead_out --lead 0.15 --hold 0.15

@@ -226,3 +226,4 @@ MIT © 2026 Miragea
 | [视频章节时间戳生成｜字幕转章节列表](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-chapter-stamps) | Video Chapter Stamps | 用带时间的字幕和章节表生成可粘贴到视频说明的章节列表，查 00:00 开头、至少三章、每章 10 秒；脚本不联网，不改字幕。 | 视频章节时间戳生成、字幕转章节、YouTube章节怎么加 |
 | [配音画面提示点对照表｜先配音后排画面](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-cue-sheet) | Voice-over Picture Cue Sheet | 用带时间的字幕和画面提示表算出每个画面的秒、帧号和时间码，查没找到和挤在一起的画面；脚本不联网，不改字幕。 | 配音画面提示点对照表、先配音后排画面、字幕生成画面时间码 |
 | [配音返修单｜听出的问题对到字幕句子](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-fix-ticket) | Voice-over Fix Ticket | 把听配音时记下的问题对到字幕句子，按读错、声音、措辞排好先后，导出要重配的句子清单；脚本不联网，不改字幕。 | 配音返修单、AI配音听完怎么改、配音返工清单 |
+| [字幕提前量调整｜字幕早出现一点、晚消失一点](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/subtitle-lead-tune) | Subtitle Lead Tuner | 把 SRT 或 WebVTT 字幕统一提前、延后几分之一秒，保持前后两句不叠，并列出显示太短、每秒字数太多的句子；脚本只改时间，不联网，不改字幕文字。 | 字幕提前量调整、字幕比声音提前出现、SRT字幕整体提前 |
