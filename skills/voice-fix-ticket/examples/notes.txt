@@ -1,0 +1,9 @@
+# 配音返修单：命令清单
+# 1) 有视频或音频：识别成带时间的字幕（需要 Key；先加 --dry-run 可离线看流程）：
+python3 scripts/voice_fix.py transcribe 我的配音.wav -o fix_in
+# 2) 示例数据（不联网）：
+python3 scripts/voice_fix.py demo -o fix_demo
+# 3) 字幕 + 听出的问题 生成返修单：
+python3 scripts/voice_fix.py build fix_demo/subs.srt fix_demo/notes.txt -o fix_out
+# 4) 核对返修单与字幕一致：
+python3 scripts/voice_fix.py verify fix_demo/subs.srt fix_demo/notes.txt fix_out

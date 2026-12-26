@@ -136,3 +136,4 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [分镜配音对照表](skills/voice-shot-sheet/SKILL.md): 分镜配音对照表：做短视频广告、产品演示和教程的人，把镜头秒数、画面和台词放进一张表，配音前估算每镜台词放不放得下，查超时、没留白、一镜多句，再逐镜配音，脚本不联网、文字不改。 (Shot Voice Sheet · Estimate whether each line fits its shot before dubbing)
 - [视频章节时间戳生成](skills/voice-chapter-stamps/SKILL.md): 视频章节时间戳生成：做教程、课程和长视频的人，用字幕按章节关键句找出每章起点，生成可粘贴到视频说明的章节列表，并查00:00开头、至少3章、每章10秒，脚本不联网、不改字幕。 (Video Chapter Stamps · Make chapter timestamps from subtitles and check the chapter rules)
 - [配音画面提示点对照表](skills/voice-cue-sheet/SKILL.md): 配音画面提示点对照表：先配音后排画面的视频创作者，用字幕按关键词找出每个画面的出现时间、帧号和时间码，生成剪辑对照表，并查未找到和挤在一起的画面，脚本不联网、不改字幕、无需显卡。 (Voice-over Picture Cue Sheet · Make a picture cue sheet from subtitles after the voice-over is done)
+- [配音返修单](skills/voice-fix-ticket/SKILL.md): 配音返修单：听完AI配音把听出的问题按时间记下来，对照字幕找到每个问题在哪一句，按读错、声音、措辞排好先后，导出要重配的句子清单，脚本不联网、不改字幕、无需显卡，可离线试跑。 (Voice-over Fix Ticket)
