@@ -227,3 +227,4 @@ MIT © 2026 Miragea
 | [配音画面提示点对照表｜先配音后排画面](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-cue-sheet) | Voice-over Picture Cue Sheet | 用带时间的字幕和画面提示表算出每个画面的秒、帧号和时间码，查没找到和挤在一起的画面；脚本不联网，不改字幕。 | 配音画面提示点对照表、先配音后排画面、字幕生成画面时间码 |
 | [配音返修单｜听出的问题对到字幕句子](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-fix-ticket) | Voice-over Fix Ticket | 把听配音时记下的问题对到字幕句子，按读错、声音、措辞排好先后，导出要重配的句子清单；脚本不联网，不改字幕。 | 配音返修单、AI配音听完怎么改、配音返工清单 |
 | [字幕提前量调整｜字幕早出现一点、晚消失一点](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/subtitle-lead-tune) | Subtitle Lead Tuner | 把 SRT 或 WebVTT 字幕统一提前、延后几分之一秒，保持前后两句不叠，并列出显示太短、每秒字数太多的句子；脚本只改时间，不联网，不改字幕文字。 | 字幕提前量调整、字幕比声音提前出现、SRT字幕整体提前 |
+| [配音台词与舞台提示分离｜括号提示不被念出来](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/voice-stage-notes) | Voiceover Stage Note Splitter | 把（颤抖，带哭腔）（停顿一下）【音乐起】这类括号提示拆出来，只送台词去配音，简称年份括号保留；脚本不联网。 | AI配音把括号念出来了、配音稿括号里的提示怎么处理、配音稿去掉语气提示 |

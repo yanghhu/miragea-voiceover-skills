@@ -1,0 +1,9 @@
+# 配音台词与舞台提示分离：命令清单
+# 1) 示例数据（不联网）：
+python3 scripts/voice_notes.py demo -o notes_demo
+# 2) 把台词和括号提示分开：
+python3 scripts/voice_notes.py scan notes_demo/script.txt -o notes_out
+# 3) 核对 speak.txt 里没有提示括号、提示都在 notes.csv：
+python3 scripts/voice_notes.py verify notes_demo/script.txt -o notes_out
+# 4) 只把 speak.txt 送去配音（需要 Key，会按账号规则计费）：
+python3 scripts/miragea_audio.py generate --text-file notes_out/speak.txt --actor-name 我的声音 --wait --output out.mp3

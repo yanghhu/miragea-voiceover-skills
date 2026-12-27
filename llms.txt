@@ -138,3 +138,4 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [配音画面提示点对照表](skills/voice-cue-sheet/SKILL.md): 配音画面提示点对照表：先配音后排画面的视频创作者，用字幕按关键词找出每个画面的出现时间、帧号和时间码，生成剪辑对照表，并查未找到和挤在一起的画面，脚本不联网、不改字幕、无需显卡。 (Voice-over Picture Cue Sheet · Make a picture cue sheet from subtitles after the voice-over is done)
 - [配音返修单](skills/voice-fix-ticket/SKILL.md): 配音返修单：听完AI配音把听出的问题按时间记下来，对照字幕找到每个问题在哪一句，按读错、声音、措辞排好先后，导出要重配的句子清单，脚本不联网、不改字幕、无需显卡，可离线试跑。 (Voice-over Fix Ticket)
 - [字幕提前量调整](skills/subtitle-lead-tune/SKILL.md): 字幕提前量调整：让每句字幕比声音早出现0.1到0.2秒、读完再多停一会儿，自动避开前后两句不叠在一起，并找出每秒字数过多的句子，脚本只改时间不改字，不联网、无需显卡，可离线试跑。
+- [配音台词与舞台提示分离](skills/voice-stage-notes/SKILL.md): 配音台词与舞台提示分离：把配音稿里（颤抖，带哭腔）（停顿一下）【音乐起】这类括号提示拆出来，只把台词送去配音，避免提示被念出声，提示另存成表，简称和年份括号保留，不联网，可离线试跑。 (Voiceover Stage Note Splitter · Split bracketed directions from the spoken words before generating audio)
