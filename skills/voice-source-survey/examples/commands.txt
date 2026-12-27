@@ -1,0 +1,7 @@
+# 视频原声体检：命令清单
+# 1) 示例数据（不联网，合成音频，没有真人声音）：
+python3 scripts/voice_source.py demo -o source_demo
+# 2) 体检你自己的视频或音频（WAV 直接读；mp4、mp3 等需要本机装有 ffmpeg）：
+python3 scripts/voice_source.py survey 我的视频.mp4 -o source_out
+# 3) 核对 spans.csv 与重新测量一致、媒体文件没被改：
+python3 scripts/voice_source.py verify 我的视频.mp4 -o source_out
