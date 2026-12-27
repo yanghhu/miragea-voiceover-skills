@@ -1,0 +1,9 @@
+# 字幕翻译错位检查：命令清单
+# 1) 没有原文字幕时：把视频或配音识别成带时间的字幕（需要 Key；先加 --dry-run 可离线看流程）：
+python3 scripts/subtitle_align.py transcribe 我的视频.mp4 -o align_in
+# 2) 示例数据（不联网）：
+python3 scripts/subtitle_align.py demo -o align_demo
+# 3) 逐条对比原文字幕和译文字幕：
+python3 scripts/subtitle_align.py check align_demo/orig.srt align_demo/trans.srt -o align_out
+# 4) 核对 issues.csv 与重新检查一致、两个字幕文件没被改：
+python3 scripts/subtitle_align.py verify align_demo/orig.srt align_demo/trans.srt -o align_out
