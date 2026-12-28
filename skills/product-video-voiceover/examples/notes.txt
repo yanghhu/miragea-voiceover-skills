@@ -1,0 +1,10 @@
+# 商品主图视频配音：命令清单
+# 1) 示例商品表（虚构，不联网）：
+python3 scripts/voice_product.py demo -o pd_demo
+# 2) 生成 15 秒配音稿：
+python3 scripts/voice_product.py build pd_demo/product.txt -o pd_out --seconds 15
+# 3) 核对台词本每句都是你写的原文：
+python3 scripts/voice_product.py verify pd_demo/product.txt pd_out
+# 4) 改价后再生成一份，只看要重配的句子：
+python3 scripts/voice_product.py build pd_demo/product_v2.txt -o pd_out2 --seconds 15
+python3 scripts/voice_product.py diff pd_out pd_out2 -o pd_diff
