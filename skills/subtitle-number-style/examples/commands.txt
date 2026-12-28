@@ -1,0 +1,11 @@
+# 字幕数字写法统一：命令清单
+# 1) 没有字幕时：把视频或配音识别成带时间的字幕（需要 Key；先加 --dry-run 可离线看流程）：
+python3 scripts/subtitle_numstyle.py transcribe 我的视频.mp4 -o num_in
+# 2) 示例字幕（虚构，不联网）：
+python3 scripts/subtitle_numstyle.py demo -o num_demo
+# 3) 只看有哪些写法混用，不写字幕：
+python3 scripts/subtitle_numstyle.py scan 我的字幕.srt -o num_out
+# 4) 写出统一后的 fixed.srt（原文件不动）：
+python3 scripts/subtitle_numstyle.py fix 我的字幕.srt -o num_out
+# 5) 核对 fixed.srt 与重新统一一致、起止时间没被动：
+python3 scripts/subtitle_numstyle.py verify 我的字幕.srt -o num_out
