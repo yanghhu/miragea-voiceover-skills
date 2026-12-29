@@ -1,0 +1,11 @@
+# 字幕中英文数字空格统一：命令清单
+# 1) 示例字幕（虚构，中英文数字间空格写法混乱，不联网）：
+python3 scripts/subtitle_spacing.py demo -o sp_demo
+# 2) 只看报告，不写字幕（默认按“补空格”统一）：
+python3 scripts/subtitle_spacing.py scan sp_demo/raw.srt -o sp_out
+# 3) 写出统一后的字幕 fixed.srt：
+python3 scripts/subtitle_spacing.py fix sp_demo/raw.srt -o sp_out
+# 4) 想要紧贴写法（去掉中英数字之间的空格）：
+python3 scripts/subtitle_spacing.py fix sp_demo/raw.srt -o sp_tight --style tight
+# 5) 核对输出与重新统一一致、时间轴没变：
+python3 scripts/subtitle_spacing.py verify sp_demo/raw.srt -o sp_out
