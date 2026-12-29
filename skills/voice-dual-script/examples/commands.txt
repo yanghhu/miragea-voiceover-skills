@@ -1,0 +1,11 @@
+# 旁白字幕双栏稿：命令清单
+# 1) 示例双栏稿（虚构，不联网）：每行 旁白 || 字幕
+python3 scripts/voice_dual.py demo -o dual_demo
+# 2) 只检查，不写文件以外的东西：
+python3 scripts/voice_dual.py check dual_demo/script.txt -o dual_out
+# 3) 拆成 speak.txt（送去配音）、subtitle.txt（给观众看）、narration.txt（带编号对照）：
+python3 scripts/voice_dual.py build dual_demo/script.txt -o dual_out
+# 4) 核对三份文件与重新拆分一致、行号一一对应：
+python3 scripts/voice_dual.py verify dual_demo/script.txt -o dual_out
+# 5) 配音只送 speak.txt（需要 Key）：
+python3 scripts/miragea_audio.py generate --text-file dual_out/speak.txt --actor-name 角色名称 --wait --output dual_out/narration.wav
