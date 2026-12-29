@@ -1,0 +1,9 @@
+# 字幕否定句核对：命令清单
+# 1) 示例字幕和参考稿（虚构，不联网）：
+python3 scripts/subtitle_negation.py demo -o ng_demo
+# 2) 只扫字幕，列出所有含否定词的条目：
+python3 scripts/subtitle_negation.py scan ng_demo/raw.srt -o ng_out
+# 3) 对照参考稿，找否定不一致和疑似漏句：
+python3 scripts/subtitle_negation.py compare ng_demo/raw.srt --script ng_demo/script.txt -o ng_out
+# 4) 核对清单与重新计算一致、字幕文件没被改动：
+python3 scripts/subtitle_negation.py verify ng_demo/raw.srt --script ng_demo/script.txt -o ng_out
