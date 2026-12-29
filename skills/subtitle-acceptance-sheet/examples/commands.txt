@@ -1,0 +1,10 @@
+# 字幕验收单：命令清单
+# 1) 示例字幕（虚构，含故意留的问题，不联网）：
+python3 scripts/subtitle_accept.py demo -o accept_demo
+# 2) 体检：空条、倒错、重叠、过短过长、每秒字数、长停顿、编号跳号：
+python3 scripts/subtitle_accept.py check accept_demo/sample.srt -o accept_out
+# 3) 只要首/中/尾人工抽查表：
+python3 scripts/subtitle_accept.py sheet accept_demo/sample.srt -o accept_sheet
+# 4) 核对输出与重新检查一致：
+python3 scripts/subtitle_accept.py verify accept_demo/sample.srt -o accept_out
+# 提醒线可调：--max-cps 每秒字数  --min-dur 最短秒  --max-dur 最长秒  --max-gap 最长停顿秒
