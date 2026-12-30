@@ -1,0 +1,9 @@
+# 字幕英文大小写统一：命令清单
+# 1) 示例字幕和示例术语表（虚构，不联网）：
+python3 scripts/subtitle_case.py demo -o cs_demo
+# 2) 只扫字幕，列出会改的条目和只标记的条目：
+python3 scripts/subtitle_case.py scan cs_demo/raw.srt -o cs_out --terms cs_demo/terms.txt
+# 3) 把词表内的词统一成规范写法，写出 fixed.srt：
+python3 scripts/subtitle_case.py fix cs_demo/raw.srt -o cs_out --terms cs_demo/terms.txt
+# 4) 核对 fixed.srt 与重新统一一致、时间全部不变：
+python3 scripts/subtitle_case.py verify cs_demo/raw.srt -o cs_out --terms cs_demo/terms.txt
