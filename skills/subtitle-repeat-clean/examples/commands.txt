@@ -1,0 +1,9 @@
+# 字幕重复条目清理：命令清单
+# 1) 示例字幕（虚构，不联网）：
+python3 scripts/subtitle_repeat.py demo -o rp_demo
+# 2) 只扫字幕，列出会合并的重复条和只标记的疑似循环：
+python3 scripts/subtitle_repeat.py scan rp_demo/raw.srt -o rp_out
+# 3) 合并连续重复条，写出 clean.srt：
+python3 scripts/subtitle_repeat.py clean rp_demo/raw.srt -o rp_out
+# 4) 核对 clean.srt 与重新计算一致、起止时间都来自原字幕：
+python3 scripts/subtitle_repeat.py verify rp_demo/raw.srt -o rp_out
