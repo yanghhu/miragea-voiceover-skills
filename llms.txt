@@ -151,3 +151,4 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [字幕中英文空格统一](skills/subtitle-cjk-spacing/SKILL.md): 字幕中英文空格统一：把 SRT 字幕里汉字与英文、数字之间的空格统一成补空格或去空格，清掉汉字之间多余空格，网址邮箱不动，时间轴原样保留。 (Subtitle CJK Spacing Fix)
 - [字幕否定句核对](skills/subtitle-negation-check/SKILL.md): 字幕否定句核对：把 SRT 字幕里含不、没有、别、无需的条目逐条列出，对照参考稿找出“不建议”被识别成“建议”这类否定丢失和疑似漏句，只出复听清单，不改字幕。 (Subtitle Negation Check)
 - [字幕重复条目清理](skills/subtitle-repeat-clean/SKILL.md): 字幕重复条目清理：把识别字幕里连续出现的相同句子合并成一条，条内同一短语连续重复的疑似识别循环单独标记，相隔较远的相同句只提示，起止时间取自原字幕，不改原文件，不联网。 (Subtitle Repeat Clean)
+- [字幕简繁统一](skills/subtitle-hans-unify/SKILL.md): 字幕简繁统一：把简体字幕里夹杂的繁体字条目按内置一对一对照表转成简体，一字多读的字、日文韩文条目只标记，时间轴不变，不改原文件，不联网。 (Subtitle Hans Unify)

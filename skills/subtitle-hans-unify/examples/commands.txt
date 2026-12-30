@@ -1,0 +1,9 @@
+# 字幕简繁统一：命令清单
+# 1) 示例字幕（虚构，不联网）：
+python3 scripts/subtitle_hans.py demo -o hs_demo
+# 2) 只扫字幕，列出会转换的繁体字条目和只标记的条目：
+python3 scripts/subtitle_hans.py scan hs_demo/raw.srt -o hs_out
+# 3) 把对照表内的繁体字转成简体，写出 fixed.srt：
+python3 scripts/subtitle_hans.py fix hs_demo/raw.srt -o hs_out
+# 4) 核对 fixed.srt 与重新转换一致、时间全部不变：
+python3 scripts/subtitle_hans.py verify hs_demo/raw.srt -o hs_out
