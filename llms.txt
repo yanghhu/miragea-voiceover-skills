@@ -153,3 +153,4 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [字幕重复条目清理](skills/subtitle-repeat-clean/SKILL.md): 字幕重复条目清理：把识别字幕里连续出现的相同句子合并成一条，条内同一短语连续重复的疑似识别循环单独标记，相隔较远的相同句只提示，起止时间取自原字幕，不改原文件，不联网。 (Subtitle Repeat Clean)
 - [字幕简繁统一](skills/subtitle-hans-unify/SKILL.md): 字幕简繁统一：把简体字幕里夹杂的繁体字条目按内置一对一对照表转成简体，一字多读的字、日文韩文条目只标记，时间轴不变，不改原文件，不联网。 (Subtitle Hans Unify)
 - [字幕英文大小写统一](skills/subtitle-case-unify/SKILL.md): 字幕英文大小写统一：把识别字幕里写法不一致的品牌名和缩写按内置词表和自备术语表统一成规范写法，全大写整句只标记，时间轴不变，不改原文件，不联网。 (Subtitle Case Unify)
+- [字幕错别字检查](skills/subtitle-typo-check/SKILL.md): 字幕错别字检查：把识别字幕里的常见成语错字按内置对照表和自备对照表改正，的地得和登陆做为只标记不改，时间轴不变，不改原文件，不联网。 (Subtitle Typo Check)

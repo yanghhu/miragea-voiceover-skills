@@ -1,0 +1,9 @@
+# 字幕错别字检查：命令清单
+# 1) 示例字幕和示例对照表（虚构，不联网）：
+python3 scripts/subtitle_typo.py demo -o ty_demo
+# 2) 只扫字幕，列出会改正的条目和只标记的条目：
+python3 scripts/subtitle_typo.py scan ty_demo/raw.srt -o ty_out --table ty_demo/table.txt
+# 3) 把对照表内的错写改正，写出 fixed.srt：
+python3 scripts/subtitle_typo.py fix ty_demo/raw.srt -o ty_out --table ty_demo/table.txt
+# 4) 核对 fixed.srt 与重新检查一致、时间全部不变：
+python3 scripts/subtitle_typo.py verify ty_demo/raw.srt -o ty_out --table ty_demo/table.txt
