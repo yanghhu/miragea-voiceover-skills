@@ -165,11 +165,14 @@ def analyse(cues, names=None):
 
 
 def md_safe(s):
-    return s.replace("|", "/").replace("`", "'")
+    s = re.sub(r"[\x00-\x1f\x7f]", " ", str(s))
+    for ch, rep in (("&", "&amp;"), ("<", "&lt;"), (">", "&gt;"), ("|", "/"), ("`", "'"), ("*", "＊"), ("_", "＿"), ("[", "（"), ("]", "）")):
+        s = s.replace(ch, rep)
+    return s
 
 
 def csv_safe(x):
-    x = str(x)
+    x = re.sub(r"[\x00-\x1f\x7f]", " ", str(x)).lstrip()
     return "'" + x if x[:1] in "=+-@" else x
 
 

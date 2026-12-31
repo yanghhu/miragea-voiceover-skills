@@ -122,13 +122,13 @@ python3 scripts/subtitle_names.py scan 识别结果.srt -o nm_out
 
 ```text
 $ python3 scripts/subtitle_names.py selftest
-已写出示例：/tmp/tmp93wc4wi_/raw.srt、names.txt（虚构字幕，含写法不一的名称）
+已写出示例：/tmp/tmps7617ry4/raw.srt、names.txt（虚构字幕，含写法不一的名称）
 字幕 7 条，发现 3 组写法不一致的名称
   英文写法：ChatGPT×1、Chat GPT×1、chatgpt×1
   中文名称：云帆学院×2、云帆学苑×1
   中文名称：李明辉×2、李明晖×1
-草稿见 /tmp/tmp93wc4wi_/o/names_draft.txt，明细见 groups.csv
-已写出 /tmp/tmp93wc4wi_/o/fixed.srt（7 条）；原文件未改动
+草稿见 /tmp/tmps7617ry4/o/names_draft.txt，明细见 groups.csv
+已写出 /tmp/tmps7617ry4/o/fixed.srt（7 条）；原文件未改动
 核对通过：fixed.srt 共 7 条，与重新检查一致，所有起止时间不变，对照表里的变体写法已统一
 selftest ok
 
