@@ -1,0 +1,9 @@
+# 字幕人名品牌名一致性：命令清单
+# 1) 示例字幕和示例名称对照表（虚构，不联网）：
+python3 scripts/subtitle_names.py demo -o nm_demo
+# 2) 只扫字幕，找出写法不一致的名称，生成名称对照表草稿：
+python3 scripts/subtitle_names.py scan nm_demo/raw.srt -o nm_out
+# 3) 核对草稿后，按名称对照表统一写法，写出 fixed.srt：
+python3 scripts/subtitle_names.py fix nm_demo/raw.srt -o nm_out --names nm_demo/names.txt
+# 4) 核对 fixed.srt 与重新检查一致、时间全部不变：
+python3 scripts/subtitle_names.py verify nm_demo/raw.srt -o nm_out --names nm_demo/names.txt
