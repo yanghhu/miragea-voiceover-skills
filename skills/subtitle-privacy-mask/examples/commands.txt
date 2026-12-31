@@ -1,0 +1,9 @@
+# 字幕隐私信息打码：命令清单
+# 1) 生成虚构示例字幕（号码均为虚构，不联网）：
+python3 scripts/subtitle_privacy.py demo -o pv_demo
+# 2) 只扫字幕，报告里只显示打码预览：
+python3 scripts/subtitle_privacy.py scan pv_demo/raw.srt -o pv_out
+# 3) 换成固定占位符，写出 masked.srt：
+python3 scripts/subtitle_privacy.py fix pv_demo/raw.srt -o pv_out
+# 4) 核对 masked.srt 已无命中、时间全部不变：
+python3 scripts/subtitle_privacy.py verify pv_demo/raw.srt -o pv_out
