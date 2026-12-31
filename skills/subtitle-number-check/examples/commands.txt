@@ -1,0 +1,9 @@
+# 字幕数字单位对稿：命令清单
+# 1) 生成虚构示例（字幕 + 参考稿，不联网）：
+python3 scripts/subtitle_numcheck.py demo -o nc_demo
+# 2) 只看字幕里有哪些数字和单位：
+python3 scripts/subtitle_numcheck.py scan nc_demo/raw.srt -o nc_out
+# 3) 和参考稿逐句对照，列出数字对不上的地方：
+python3 scripts/subtitle_numcheck.py compare nc_demo/raw.srt --script nc_demo/script.txt -o nc_out
+# 4) 核对三份清单与重新计算一致、字幕没被改：
+python3 scripts/subtitle_numcheck.py verify nc_demo/raw.srt --script nc_demo/script.txt -o nc_out
