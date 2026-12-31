@@ -1,0 +1,9 @@
+# 字幕极限词检查：命令清单
+# 1) 示例字幕、替换表和补充词表（虚构，不联网）：
+python3 scripts/subtitle_banned.py demo -o bw_demo
+# 2) 只扫字幕，列出含极限词的条目和待核对清单：
+python3 scripts/subtitle_banned.py scan bw_demo/raw.srt -o bw_out --words bw_demo/words.txt
+# 3) 核对后按替换表改写，写出 fixed.srt：
+python3 scripts/subtitle_banned.py fix bw_demo/raw.srt -o bw_out --map bw_demo/replace.txt
+# 4) 核对 fixed.srt 与重新替换一致、时间全部不变：
+python3 scripts/subtitle_banned.py verify bw_demo/raw.srt -o bw_out --map bw_demo/replace.txt
