@@ -1,0 +1,9 @@
+# 重点字幕挑选：命令清单
+# 1) 生成虚构示例（完整字幕，不联网）：
+python3 scripts/subtitle_keylines.py demo -o kl_demo
+# 2) 给每条字幕打分，看哪些算重点：
+python3 scripts/subtitle_keylines.py scan kl_demo/full.srt -o kl_out
+# 3) 每分钟最多挑 6 条，写出只留重点的 key.srt：
+python3 scripts/subtitle_keylines.py pick kl_demo/full.srt -o kl_out --per-minute 6
+# 4) 核对输出与重新计算一致、原字幕没被改：
+python3 scripts/subtitle_keylines.py verify kl_demo/full.srt -o kl_out --per-minute 6

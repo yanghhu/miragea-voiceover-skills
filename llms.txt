@@ -158,3 +158,4 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [字幕极限词检查](skills/subtitle-banned-words/SKILL.md): 字幕极限词检查：发布前把字幕里最、第一、顶级、100%、万能这类广告极限词逐条标出来，生成待核对清单，确认后按替换表改写，时间轴不变，只标记不判断是否违规，不联网。 (Subtitle Extreme Word Check)
 - [字幕隐私信息打码](skills/subtitle-privacy-mask/SKILL.md): 字幕隐私信息打码：发布前把字幕里的手机号、身份证号、银行卡号、邮箱和口述数字串找出来，报告只显示打码预览，再换成固定占位符，时间轴不变，不是合规检查，不联网。 (Subtitle Privacy Mask)
 - [字幕数字单位对稿](skills/subtitle-number-check/SKILL.md): 字幕数字单位对稿：发布前把字幕里的数字和单位逐句对照参考稿，零点五千克与5千克、百分之三与3%自动换算，找出0.5变5、50元变30元的错处，只列清单不改字幕，不联网。 (Subtitle Number Check)
+- [重点字幕挑选](skills/subtitle-key-lines/SKILL.md): 重点字幕挑选：把完整字幕里带数字金额日期、否定提醒、英文名称和操作步骤的条目挑出来，生成只留重点的SRT和挑选清单，每分钟条数可设，原字幕不改，不联网。 (Subtitle Key Lines)
