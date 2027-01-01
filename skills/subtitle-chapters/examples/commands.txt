@@ -1,0 +1,9 @@
+# 字幕章节时间戳：命令清单
+# 1) 生成虚构示例字幕（不联网）：
+python3 scripts/subtitle_chapters.py demo -o ch_demo
+# 2) 按转场词和停顿生成章节草稿：
+python3 scripts/subtitle_chapters.py build ch_demo/talk.srt -o ch_out
+# 3) 章节更细（最短 8 秒、停顿 2 秒）：
+python3 scripts/subtitle_chapters.py build ch_demo/talk.srt -o ch_fine --min-len 8 --gap 2
+# 4) 核对输出与重新计算一致、原字幕没被改：
+python3 scripts/subtitle_chapters.py verify ch_demo/talk.srt -o ch_out
