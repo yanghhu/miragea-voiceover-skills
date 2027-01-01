@@ -1,0 +1,7 @@
+# 字幕高频词统计：命令清单
+# 1) 生成虚构示例字幕（不联网）：
+python3 scripts/subtitle_wordfreq.py demo -o wf_demo
+# 2) 统计高频词和口头语（至少出现 3 次，取前 30 个）：
+python3 scripts/subtitle_wordfreq.py count wf_demo/talk.srt -o wf_out --min-count 3 --top 30
+# 3) 核对输出与重新计算一致、原字幕没被改：
+python3 scripts/subtitle_wordfreq.py verify wf_demo/talk.srt -o wf_out --min-count 3 --top 30
