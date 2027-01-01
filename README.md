@@ -249,3 +249,4 @@ MIT © 2026 Miragea
 | [字幕数字单位对稿｜核对金额日期用量有没有错](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/subtitle-number-check) | Subtitle Number Check | 发布前把字幕里的数字和单位逐句对照参考稿，零点五千克与5千克这类写法自动换算，找出0.5变5、50元变30元的错处，只列清单不改字幕。 | 字幕数字单位对稿、AI字幕数字金额日期怎么核对、字幕数字核对 |
 | [重点字幕挑选｜只留数字提醒名称的精简字幕](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/subtitle-key-lines) | Subtitle Key Lines | 把完整字幕里带数字金额日期、否定提醒、英文名称和操作步骤的条目挑出来，生成只留重点的SRT和挑选清单，每分钟条数可设，原字幕不改。 | 重点字幕挑选、视频只加重点字幕怎么做、哪些字幕必须保留 |
 | [字幕高频词统计｜词频表和口头语每分钟次数](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/subtitle-word-freq) | Subtitle Word Frequency | 统计SRT字幕里出现最多的词语和短语，同时数出然后、就是说、其实、对吧等口头语每分钟出现几次，输出词频表和口头语表，原字幕不改。 | 字幕高频词统计、视频字幕词频统计、口头禅统计 |
+| [字幕口误更正标记｜找出说错重说的位置](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/subtitle-retake-mark) | Subtitle Retake Marker | 在SRT字幕里找出说错了、不对、我是说、我重说这类口误更正的位置，列出该条和上一条字幕，只标记不改字幕。 | 字幕口误更正标记、口播剪辑找口误、说错了重说怎么剪 |

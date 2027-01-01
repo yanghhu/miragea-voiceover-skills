@@ -1,0 +1,9 @@
+# 字幕口误更正标记：命令清单
+# 1) 生成虚构示例字幕（不联网）：
+python3 scripts/subtitle_retake.py demo -o rt_demo
+# 2) 标出疑似口误更正的位置（强提示词加弱提示词）：
+python3 scripts/subtitle_retake.py scan rt_demo/talk.srt -o rt_out
+# 3) 只看强提示词：
+python3 scripts/subtitle_retake.py scan rt_demo/talk.srt -o rt_strong --strong-only
+# 4) 核对输出与重新计算一致、原字幕没被改：
+python3 scripts/subtitle_retake.py verify rt_demo/talk.srt -o rt_out
