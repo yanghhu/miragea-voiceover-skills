@@ -252,3 +252,4 @@ MIT © 2026 Miragea
 | [字幕口误更正标记｜找出说错重说的位置](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/subtitle-retake-mark) | Subtitle Retake Marker | 在SRT字幕里找出说错了、不对、我是说、我重说这类口误更正的位置，列出该条和上一条字幕，只标记不改字幕。 | 字幕口误更正标记、口播剪辑找口误、说错了重说怎么剪 |
 | [字幕章节时间戳｜字幕生成视频章节草稿](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/subtitle-chapters) | Subtitle Chapter Marks | 把SRT字幕按第一步、接下来、最后等转场词和长停顿切成章节，生成可粘贴到视频简介的0:00格式章节草稿，标题需人工改写。 | 字幕章节时间戳、视频章节生成、视频简介时间戳怎么写 |
 | [字幕阅读速度检查｜字幕太快看不清自查](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/subtitle-reading-speed) | Subtitle Reading Speed Check | 逐条算每秒字数、单行字数和显示时长，标出观众来不及读的字幕，可只延长结束时间，原字幕不改。 | 字幕阅读速度检查、字幕太快看不清、字幕每秒多少字合适 |
+| [字幕漏识别检查｜字幕空档自查](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/subtitle-dropout-check) | Subtitle Dropout Check | 找出字幕里超过设定秒数没有任何字幕的空档，含开头和结尾，按时间块统计覆盖率，生成回听片段清单，原字幕不改。 | 字幕漏识别检查、字幕有一段空白、语音转文字漏了一段 |

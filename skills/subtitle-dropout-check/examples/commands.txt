@@ -1,0 +1,11 @@
+# 字幕漏识别检查：命令清单
+# 1) 生成虚构示例字幕（不联网）：
+python3 scripts/subtitle_dropout.py demo -o dr_demo
+# 2) 找出超过 4 秒没有字幕的空档，并检查结尾（总长按 120 秒）：
+python3 scripts/subtitle_dropout.py scan dr_demo/meeting.srt -o dr_out --total 120
+# 3) 只关心 10 秒以上的长空档：
+python3 scripts/subtitle_dropout.py scan dr_demo/meeting.srt -o dr_long --total 120 --max-gap 10
+# 4) 生成回听片段清单（每段前后各留 2 秒）：
+python3 scripts/subtitle_dropout.py recheck dr_demo/meeting.srt -o dr_out --total 120
+# 5) 核对输出与重新计算一致、原字幕没被改：
+python3 scripts/subtitle_dropout.py verify dr_demo/meeting.srt -o dr_out --total 120
