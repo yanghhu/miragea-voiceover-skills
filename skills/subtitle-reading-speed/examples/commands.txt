@@ -1,0 +1,11 @@
+# 字幕阅读速度检查：命令清单
+# 1) 生成虚构示例字幕（不联网）：
+python3 scripts/subtitle_speed.py demo -o sp_demo
+# 2) 逐条检查读速、单行字数、显示时长：
+python3 scripts/subtitle_speed.py scan sp_demo/talk.srt -o sp_out
+# 3) 放宽到每秒 12 字、单行 20 字：
+python3 scripts/subtitle_speed.py scan sp_demo/talk.srt -o sp_loose --max-cps 12 --max-cpl 20
+# 4) 只延长过快字幕的结束时间，文字不动：
+python3 scripts/subtitle_speed.py extend sp_demo/talk.srt -o sp_fix
+# 5) 核对输出与重新计算一致、原字幕没被改：
+python3 scripts/subtitle_speed.py verify sp_demo/talk.srt -o sp_out

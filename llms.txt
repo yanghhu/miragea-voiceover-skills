@@ -162,3 +162,4 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [字幕高频词统计](skills/subtitle-word-freq/SKILL.md): 字幕高频词统计：统计SRT字幕里出现最多的词语和短语，同时数出然后、就是说、其实、对吧等口头语每分钟出现几次，输出词频表、口头语表和报告，不改原字幕，不联网。 (Subtitle Word Frequency)
 - [字幕口误更正标记](skills/subtitle-retake-mark/SKILL.md): 字幕口误更正标记：在SRT字幕里找出说错了、不对、我是说、我重说这类口误更正的位置，列出该条和上一条字幕，只标记不改字幕，不联网。 (Subtitle Retake Marker)
 - [字幕章节时间戳](skills/subtitle-chapters/SKILL.md): 字幕章节时间戳：把SRT字幕按转场词和长停顿切成章节，生成可粘贴到视频简介的0:00格式章节草稿，不改原字幕，不联网。 (Subtitle Chapter Marks)
+- [字幕阅读速度检查](skills/subtitle-reading-speed/SKILL.md): 字幕阅读速度检查：逐条算每秒字数、单行字数和显示时长，标出观众来不及读的字幕，可只延长结束时间，不改文字，不联网。 (Subtitle Reading Speed Check)
