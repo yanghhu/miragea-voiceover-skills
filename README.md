@@ -253,3 +253,4 @@ MIT © 2026 Miragea
 | [字幕章节时间戳｜字幕生成视频章节草稿](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/subtitle-chapters) | Subtitle Chapter Marks | 把SRT字幕按第一步、接下来、最后等转场词和长停顿切成章节，生成可粘贴到视频简介的0:00格式章节草稿，标题需人工改写。 | 字幕章节时间戳、视频章节生成、视频简介时间戳怎么写 |
 | [字幕阅读速度检查｜字幕太快看不清自查](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/subtitle-reading-speed) | Subtitle Reading Speed Check | 逐条算每秒字数、单行字数和显示时长，标出观众来不及读的字幕，可只延长结束时间，原字幕不改。 | 字幕阅读速度检查、字幕太快看不清、字幕每秒多少字合适 |
 | [字幕漏识别检查｜字幕空档自查](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/subtitle-dropout-check) | Subtitle Dropout Check | 找出字幕里超过设定秒数没有任何字幕的空档，含开头和结尾，按时间块统计覆盖率，生成回听片段清单，原字幕不改。 | 字幕漏识别检查、字幕有一段空白、语音转文字漏了一段 |
+| [字幕改稿对比｜改了哪里一目了然](https://github.com/yanghhu/miragea-voiceover-skills/tree/main/skills/subtitle-edit-diff) | Subtitle Edit Diff | 原始字幕和改稿逐条对比，列出改字、改时间、合并缺失，数字、否定词、英文名称被改的标风险，两份字幕都不改。 | 字幕改稿对比、字幕改前改后对比、AI润色字幕有没有改坏 |

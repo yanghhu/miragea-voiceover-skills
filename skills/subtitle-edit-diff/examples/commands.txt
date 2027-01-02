@@ -1,0 +1,9 @@
+# 字幕改稿对比：命令清单
+# 1) 生成虚构示例（原始字幕和改稿，不联网）：
+python3 scripts/subtitle_diff.py demo -o df_demo
+# 2) 逐条对比原始字幕和改稿：
+python3 scripts/subtitle_diff.py compare df_demo/raw.srt df_demo/edited.srt -o df_out
+# 3) 检查这一轮是不是只改了文字（条数和时间都没动）：
+python3 scripts/subtitle_diff.py lock df_demo/raw.srt df_demo/edited.srt
+# 4) 核对输出与重新计算一致、两份字幕没被改：
+python3 scripts/subtitle_diff.py verify df_demo/raw.srt df_demo/edited.srt -o df_out
