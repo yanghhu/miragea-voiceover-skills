@@ -1,0 +1,9 @@
+# 字幕幻觉检查：命令清单
+# 1) 生成虚构示例（字幕和静音区间，不联网）：
+python3 scripts/subtitle_halluc.py demo -o hc_demo
+# 2) 扫描：静音里有字、结尾套话、同一句循环：
+python3 scripts/subtitle_halluc.py scan hc_demo/sample.srt --silence hc_demo/silence.txt -o hc_out
+# 3) 核对输出与重新计算一致、字幕没被改：
+python3 scripts/subtitle_halluc.py verify hc_demo/sample.srt --silence hc_demo/silence.txt -o hc_out
+# 静音区间从音频里取（需要本机有 ffmpeg，输出的日志可直接给 --silence）：
+# ffmpeg -hide_banner -i 我的录音.wav -af silencedetect=noise=-35dB:d=1 -f null -

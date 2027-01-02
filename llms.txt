@@ -165,3 +165,4 @@ AI voiceover & subtitle skills for agents: script in, multi-voice voiceover WAV 
 - [字幕阅读速度检查](skills/subtitle-reading-speed/SKILL.md): 字幕阅读速度检查：逐条算每秒字数、单行字数和显示时长，标出观众来不及读的字幕，可只延长结束时间，不改文字，不联网。 (Subtitle Reading Speed Check)
 - [字幕漏识别检查](skills/subtitle-dropout-check/SKILL.md): 字幕漏识别检查：找出字幕里超过设定秒数没有任何字幕的空档，含开头过晚、结尾过早，按时间块统计覆盖率，生成回听片段清单，不改原字幕，不联网。 (Subtitle Dropout Check)
 - [字幕改稿对比](skills/subtitle-edit-diff/SKILL.md): 字幕改稿对比：原始字幕和改稿逐条对比，列出改字、改时间、合并缺失，标出数字、否定词、英文名称被改的风险，不改原字幕，不联网。 (Subtitle Edit Diff)
+- [字幕幻觉检查](skills/subtitle-hallucination-check/SKILL.md): 字幕幻觉检查：对照静音区间找出静音里冒出的台词、点赞订阅类结尾套话和同一句循环，生成回听清单，不改原字幕，不联网。 (Subtitle Hallucination Check)
